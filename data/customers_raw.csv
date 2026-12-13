@@ -1,0 +1,3001 @@
+customer_id,age,city,employment_type,monthly_income,credit_score
+C00001,24,Pune,Salaried,46300.0,631.0
+C00002,51,Lucknow,Salaried,27000.0,778.0
+C00003,46,MUMBAI ,Self-Employed,43200.0,695.0
+C00004,38,Mumbai,Salaried,30600.0,737.0
+C00005,37,JAIPUR ,Salaried,41200.0,718.0
+C00006,54,Bengaluru,Salaried,14700.0,688.0
+C00007,24,Pune,Salaried,28100.0,666.0
+C00008,48,Bengaluru,Salaried,90100.0,748.0
+C00009,28,Delhi,Self-Employed,67800.0,771.0
+C00010,24,Pune,Salaried,84400.0,766.0
+C00011,41,Delhi,Salaried,87100.0,607.0
+C00012,59,Delhi,Salaried,63100.0,781.0
+C00013,49,Bengaluru,Gig Worker,,665.0
+C00014,50,Pune,Salaried,29200.0,637.0
+C00015,48,Lucknow,Salaried,78100.0,678.0
+C00016,51,Mumbai,Salaried,48000.0,748.0
+C00017,41,Delhi,Salaried,143200.0,728.0
+C00018,25,Lucknow,Salaried,39600.0,672.0
+C00019,53,Delhi,Self-Employed,113300.0,749.0
+C00020,38,Delhi,Salaried,43500.0,700.0
+C00021,40,Mumbai,Salaried,85100.0,650.0
+C00022,35,Bengaluru,Salaried,100100.0,640.0
+C00023,28,Jaipur,Self-Employed,29400.0,719.0
+C00024,57,Pune,Self-Employed,37500.0,684.0
+C00025,51,Pune,Self-Employed,29300.0,594.0
+C00026,46,Delhi,Salaried,26800.0,749.0
+C00027,36,Mumbai,Self-Employed,63000.0,656.0
+C00028,53,Bengaluru,Self-Employed,42700.0,801.0
+C00029,42,Delhi,Salaried,47700.0,592.0
+C00030,38,Mumbai,Salaried,59900.0,677.0
+C00031,38,MUMBAI ,Self-Employed,20200.0,641.0
+C00032,29,Delhi,Salaried,83200.0,622.0
+C00033,24,Bengaluru,Self-Employed,39900.0,656.0
+C00034,42,Pune,Salaried,59300.0,814.0
+C00035,55,Delhi,Salaried,61700.0,700.0
+C00036,23,Bengaluru,Salaried,86400.0,635.0
+C00037,54,Jaipur,Self-Employed,44500.0,562.0
+C00038,53,Pune,Self-Employed,17900.0,570.0
+C00039,31,Jaipur,Salaried,47800.0,652.0
+C00040,45,Bengaluru,Salaried,51000.0,646.0
+C00041,27,Jaipur,Salaried,29300.0,674.0
+C00042,50,Mumbai,Salaried,49800.0,531.0
+C00043,48,Mumbai,Gig Worker,39600.0,684.0
+C00044,34,Delhi,Salaried,25500.0,762.0
+C00045,23,Bengaluru,Salaried,63100.0,804.0
+C00046,58,Mumbai,Salaried,36200.0,557.0
+C00047,38,Mumbai,Gig Worker,38800.0,634.0
+C00048,55,Pune,Salaried,37900.0,630.0
+C00049,47,Mumbai,Self-Employed,81300.0,700.0
+C00050,51,Mumbai,Salaried,45800.0,605.0
+C00051,50,Delhi,Salaried,48300.0,808.0
+C00052,28,Mumbai,Self-Employed,38200.0,693.0
+C00053,35,Mumbai,Salaried,57400.0,681.0
+C00054,39,Mumbai,Self-Employed,85600.0,801.0
+C00055,40,Mumbai,Salaried,62400.0,689.0
+C00056,22,Pune,Self-Employed,63500.0,718.0
+C00057,42,Lucknow,Self-Employed,,637.0
+C00058,27,Bengaluru,Self-Employed,25100.0,594.0
+C00059,49,Pune,Salaried,31400.0,647.0
+C00060,47,Jaipur,Self-Employed,42500.0,843.0
+C00061,56,Lucknow,Gig Worker,,734.0
+C00062,50,BENGALURU ,Salaried,28900.0,709.0
+C00063,35,Jaipur,Salaried,20100.0,622.0
+C00064,58,Lucknow,Self-Employed,25400.0,754.0
+C00065,37,Jaipur,Salaried,41500.0,595.0
+C00066,33,Bengaluru,Self-Employed,45200.0,580.0
+C00067,56,Delhi,Self-Employed,32600.0,651.0
+C00068,35,Delhi,Salaried,48300.0,827.0
+C00069,23,Bengaluru,Salaried,38400.0,823.0
+C00070,39,Bengaluru,Salaried,76200.0,658.0
+C00071,52,Mumbai,Salaried,43400.0,643.0
+C00072,28,Bengaluru,Gig Worker,63800.0,575.0
+C00073,39,BENGALURU ,Salaried,51100.0,695.0
+C00074,26,Jaipur,Salaried,24800.0,701.0
+C00075,47,Delhi,Self-Employed,44800.0,745.0
+C00076,39,Mumbai,Salaried,26700.0,754.0
+C00077,33,JAIPUR ,Self-Employed,44400.0,676.0
+C00078,29,Jaipur,Salaried,33300.0,729.0
+C00079,43,Lucknow,Salaried,55400.0,641.0
+C00080,47,Jaipur,Salaried,25500.0,728.0
+C00081,57,Jaipur,Self-Employed,46900.0,654.0
+C00082,38,Mumbai,Self-Employed,60300.0,722.0
+C00083,27,Mumbai,Self-Employed,70200.0,716.0
+C00084,53,Mumbai,Gig Worker,33100.0,695.0
+C00085,45,Bengaluru,Self-Employed,47000.0,746.0
+C00086,48,Lucknow,Self-Employed,50700.0,580.0
+C00087,24,Mumbai,Salaried,93500.0,615.0
+C00088,33,Bengaluru,Gig Worker,23900.0,671.0
+C00089,50,Mumbai,Self-Employed,30900.0,589.0
+C00090,53,Delhi,Gig Worker,164700.0,662.0
+C00091,37,Delhi,Salaried,41200.0,664.0
+C00092,52,Delhi,Salaried,19900.0,782.0
+C00093,53,Lucknow,Self-Employed,35900.0,700.0
+C00094,36,Mumbai,Salaried,13400.0,762.0
+C00095,56,Jaipur,Salaried,52000.0,711.0
+C00096,32,Pune,Gig Worker,67100.0,653.0
+C00097,30,Delhi,Salaried,30900.0,699.0
+C00098,47,Delhi,Salaried,37700.0,741.0
+C00099,45,Jaipur,Salaried,70700.0,774.0
+C00100,26,Mumbai,Salaried,21200.0,681.0
+C00101,53,Lucknow,Self-Employed,25700.0,575.0
+C00102,28,Delhi,Gig Worker,42100.0,570.0
+C00103,52,Pune,Gig Worker,33200.0,667.0
+C00104,21,Jaipur,Self-Employed,40900.0,526.0
+C00105,52,Mumbai,Self-Employed,26400.0,816.0
+C00106,51,Mumbai,Salaried,51400.0,732.0
+C00107,51,Lucknow,Self-Employed,43600.0,646.0
+C00108,46,Mumbai,Salaried,59700.0,612.0
+C00109,39,Mumbai,Salaried,51000.0,762.0
+C00110,48,Mumbai,Gig Worker,51200.0,612.0
+C00111,31,Mumbai,Self-Employed,24300.0,619.0
+C00112,51,Pune,Salaried,58200.0,636.0
+C00113,42,PUNE ,Self-Employed,40200.0,698.0
+C00114,38,Mumbai,Salaried,43300.0,733.0
+C00115,40,Jaipur,Salaried,74700.0,773.0
+C00116,43,Delhi,Salaried,33700.0,763.0
+C00117,22,Delhi,Salaried,85700.0,690.0
+C00118,26,Bengaluru,Salaried,89300.0,761.0
+C00119,30,Lucknow,Salaried,65400.0,643.0
+C00120,25,Delhi,Salaried,30000.0,563.0
+C00121,38,Delhi,Salaried,17400.0,643.0
+C00122,47,Bengaluru,Gig Worker,75800.0,634.0
+C00123,46,Jaipur,Self-Employed,49000.0,646.0
+C00124,39,Delhi,Gig Worker,33300.0,623.0
+C00125,54,Mumbai,Salaried,79100.0,658.0
+C00126,43,Pune,Self-Employed,31600.0,733.0
+C00127,24,Mumbai,Self-Employed,38500.0,810.0
+C00128,50,DELHI ,Salaried,59100.0,569.0
+C00129,43,Delhi,Salaried,28300.0,600.0
+C00130,45,Mumbai,Salaried,44400.0,635.0
+C00131,43,Bengaluru,Salaried,76100.0,744.0
+C00132,42,Jaipur,Salaried,51300.0,676.0
+C00133,24,Pune,Salaried,81700.0,639.0
+C00134,42,Pune,Salaried,77700.0,740.0
+C00135,52,Lucknow,Self-Employed,46800.0,757.0
+C00136,32,Mumbai,Salaried,16300.0,689.0
+C00137,44,Mumbai,Salaried,28400.0,633.0
+C00138,22,Lucknow,Self-Employed,65700.0,709.0
+C00139,34,Mumbai,Salaried,23200.0,674.0
+C00140,38,Pune,Salaried,40300.0,673.0
+C00141,59,Pune,Salaried,54300.0,654.0
+C00142,29,DELHI ,Salaried,90300.0,755.0
+C00143,31,Bengaluru,Salaried,36000.0,707.0
+C00144,36,Delhi,Salaried,34900.0,762.0
+C00145,59,Delhi,Salaried,45500.0,784.0
+C00146,54,Bengaluru,Gig Worker,54600.0,722.0
+C00147,22,Mumbai,Gig Worker,43500.0,655.0
+C00148,30,Jaipur,Salaried,74800.0,763.0
+C00149,53,Lucknow,Salaried,32500.0,723.0
+C00150,23,Jaipur,Salaried,49200.0,872.0
+C00151,54,Mumbai,Self-Employed,57000.0,712.0
+C00152,31,Mumbai,Self-Employed,38900.0,739.0
+C00153,56,Mumbai,Salaried,68000.0,710.0
+C00154,32,Delhi,Salaried,49900.0,683.0
+C00155,37,Lucknow,Salaried,66500.0,672.0
+C00156,46,Mumbai,Gig Worker,50900.0,711.0
+C00157,25,MUMBAI ,Gig Worker,55200.0,726.0
+C00158,42,Jaipur,Salaried,35100.0,771.0
+C00159,40,Mumbai,Salaried,35100.0,712.0
+C00160,51,Delhi,Salaried,80900.0,658.0
+C00161,59,Delhi,Self-Employed,62100.0,667.0
+C00162,46,Bengaluru,Gig Worker,29400.0,597.0
+C00163,36,Jaipur,Salaried,50600.0,806.0
+C00164,36,Delhi,Salaried,16000.0,652.0
+C00165,37,Lucknow,Salaried,36000.0,758.0
+C00166,52,Jaipur,Salaried,71900.0,709.0
+C00167,33,Jaipur,Self-Employed,44100.0,711.0
+C00168,27,Mumbai,Salaried,49200.0,682.0
+C00169,34,Delhi,Gig Worker,12000.0,635.0
+C00170,21,Jaipur,Salaried,39100.0,622.0
+C00171,25,Mumbai,Salaried,54300.0,811.0
+C00172,24,Bengaluru,Salaried,57500.0,698.0
+C00173,51,Pune,Salaried,71900.0,769.0
+C00174,49,Delhi,Salaried,,787.0
+C00175,48,Jaipur,Self-Employed,43300.0,661.0
+C00176,39,Lucknow,Salaried,25600.0,720.0
+C00177,48,Pune,Salaried,42500.0,693.0
+C00178,27,Bengaluru,Salaried,26400.0,609.0
+C00179,56,Jaipur,Salaried,20300.0,677.0
+C00180,40,Bengaluru,Gig Worker,28600.0,731.0
+C00181,57,Pune,Gig Worker,91900.0,655.0
+C00182,26,JAIPUR ,Salaried,41300.0,667.0
+C00183,40,Pune,Self-Employed,51500.0,678.0
+C00184,48,Mumbai,Self-Employed,37000.0,838.0
+C00185,40,Delhi,Gig Worker,20800.0,562.0
+C00186,38,Mumbai,Salaried,,725.0
+C00187,27,Bengaluru,Salaried,17500.0,672.0
+C00188,35,Bengaluru,Salaried,36300.0,645.0
+C00189,30,Bengaluru,Self-Employed,45500.0,671.0
+C00190,32,Mumbai,Self-Employed,51700.0,737.0
+C00191,47,Jaipur,Salaried,33600.0,741.0
+C00192,45,Lucknow,Salaried,20400.0,703.0
+C00193,44,Mumbai,Self-Employed,32500.0,766.0
+C00194,35,Pune,Self-Employed,33300.0,779.0
+C00195,58,Pune,Salaried,32900.0,747.0
+C00196,24,Bengaluru,Self-Employed,72200.0,652.0
+C00197,34,Delhi,Salaried,27000.0,725.0
+C00198,25,Jaipur,Salaried,53400.0,725.0
+C00199,34,Lucknow,Salaried,50100.0,633.0
+C00200,58,Pune,Self-Employed,71800.0,580.0
+C00201,35,Lucknow,Gig Worker,43900.0,548.0
+C00202,56,Lucknow,Salaried,66600.0,695.0
+C00203,40,Mumbai,Salaried,43200.0,711.0
+C00204,48,Bengaluru,Salaried,56700.0,607.0
+C00205,38,Bengaluru,Salaried,23700.0,763.0
+C00206,31,Lucknow,Salaried,14200.0,701.0
+C00207,50,Delhi,Salaried,55300.0,784.0
+C00208,58,MUMBAI ,Salaried,56600.0,716.0
+C00209,31,Jaipur,Salaried,57800.0,615.0
+C00210,51,Mumbai,Salaried,36800.0,722.0
+C00211,31,Jaipur,Self-Employed,91200.0,737.0
+C00212,48,Mumbai,Salaried,37900.0,652.0
+C00213,51,Lucknow,Self-Employed,56400.0,589.0
+C00214,38,Jaipur,Gig Worker,60900.0,697.0
+C00215,49,Mumbai,Salaried,101100.0,620.0
+C00216,31,Pune,Salaried,40400.0,768.0
+C00217,24,Mumbai,Salaried,34800.0,661.0
+C00218,24,Bengaluru,Salaried,23800.0,811.0
+C00219,38,Pune,Salaried,93800.0,541.0
+C00220,56,Jaipur,Salaried,56400.0,699.0
+C00221,25,Delhi,Salaried,57200.0,790.0
+C00222,38,Mumbai,Salaried,189600.0,628.0
+C00223,48,Pune,Salaried,54000.0,679.0
+C00224,28,Bengaluru,Self-Employed,26000.0,662.0
+C00225,49,Bengaluru,Salaried,42700.0,642.0
+C00226,32,Delhi,Salaried,30100.0,707.0
+C00227,52,Mumbai,Self-Employed,39000.0,599.0
+C00228,43,Jaipur,Salaried,38900.0,682.0
+C00229,42,Delhi,Self-Employed,35800.0,726.0
+C00230,27,Mumbai,Salaried,24900.0,675.0
+C00231,39,Lucknow,Salaried,95500.0,620.0
+C00232,54,Delhi,Gig Worker,53300.0,762.0
+C00233,21,PUNE ,Salaried,42100.0,741.0
+C00234,50,Mumbai,Salaried,65600.0,617.0
+C00235,40,Jaipur,Gig Worker,57600.0,599.0
+C00236,49,Pune,Self-Employed,52800.0,623.0
+C00237,46,Jaipur,Self-Employed,63500.0,728.0
+C00238,37,Delhi,Salaried,49500.0,709.0
+C00239,33,Bengaluru,Salaried,63000.0,745.0
+C00240,45,Pune,Self-Employed,65400.0,667.0
+C00241,26,Mumbai,Salaried,50200.0,625.0
+C00242,43,Mumbai,Salaried,42200.0,754.0
+C00243,24,Delhi,Self-Employed,92800.0,651.0
+C00244,46,Lucknow,Salaried,37600.0,703.0
+C00245,45,Pune,Salaried,55600.0,582.0
+C00246,24,Bengaluru,Salaried,56200.0,650.0
+C00247,50,Pune,Salaried,35400.0,761.0
+C00248,37,Bengaluru,Self-Employed,32400.0,640.0
+C00249,51,Bengaluru,Self-Employed,39800.0,747.0
+C00250,22,Bengaluru,Salaried,37400.0,527.0
+C00251,27,Pune,Salaried,24200.0,651.0
+C00252,40,Delhi,Salaried,34800.0,678.0
+C00253,28,Jaipur,Salaried,,812.0
+C00254,33,Jaipur,Salaried,82400.0,608.0
+C00255,46,Mumbai,Gig Worker,59800.0,737.0
+C00256,26,Bengaluru,Salaried,14500.0,764.0
+C00257,47,Delhi,Salaried,62200.0,639.0
+C00258,25,Lucknow,Gig Worker,36300.0,664.0
+C00259,27,Lucknow,Salaried,57200.0,700.0
+C00260,43,Lucknow,Gig Worker,46300.0,586.0
+C00261,51,Mumbai,Salaried,42800.0,658.0
+C00262,27,Delhi,Salaried,44500.0,779.0
+C00263,32,Delhi,Gig Worker,46200.0,727.0
+C00264,57,Delhi,Salaried,85400.0,679.0
+C00265,59,Delhi,Salaried,46200.0,698.0
+C00266,43,Delhi,Salaried,76000.0,731.0
+C00267,38,Lucknow,Self-Employed,,744.0
+C00268,34,Delhi,Salaried,63000.0,651.0
+C00269,44,Delhi,Salaried,20900.0,797.0
+C00270,44,Jaipur,Self-Employed,77100.0,782.0
+C00271,32,Bengaluru,Self-Employed,37900.0,737.0
+C00272,21,Pune,Salaried,64300.0,631.0
+C00273,26,Bengaluru,Salaried,30100.0,619.0
+C00274,58,Jaipur,Salaried,27400.0,667.0
+C00275,37,Bengaluru,Salaried,113500.0,694.0
+C00276,39,Bengaluru,Salaried,30300.0,566.0
+C00277,39,Pune,Salaried,78100.0,725.0
+C00278,51,Bengaluru,Salaried,49200.0,780.0
+C00279,23,Mumbai,Salaried,38600.0,730.0
+C00280,24,Bengaluru,Self-Employed,45700.0,643.0
+C00281,31,Delhi,Salaried,26000.0,634.0
+C00282,39,Jaipur,Gig Worker,46300.0,711.0
+C00283,47,Mumbai,Gig Worker,28600.0,679.0
+C00284,40,Delhi,Salaried,39000.0,721.0
+C00285,38,Mumbai,Gig Worker,70700.0,732.0
+C00286,57,Jaipur,Self-Employed,52300.0,766.0
+C00287,27,Mumbai,Salaried,23900.0,611.0
+C00288,43,Pune,Self-Employed,68400.0,706.0
+C00289,42,Jaipur,Salaried,46500.0,665.0
+C00290,39,Delhi,Self-Employed,36500.0,683.0
+C00291,52,Pune,Salaried,65300.0,751.0
+C00292,31,Mumbai,Salaried,43300.0,758.0
+C00293,58,Delhi,Salaried,27600.0,788.0
+C00294,33,Pune,Gig Worker,107100.0,720.0
+C00295,42,Lucknow,Salaried,46300.0,682.0
+C00296,41,Mumbai,Salaried,45000.0,672.0
+C00297,54,Bengaluru,Salaried,38900.0,569.0
+C00298,38,Mumbai,Salaried,79300.0,784.0
+C00299,32,Bengaluru,Self-Employed,36800.0,667.0
+C00300,21,Bengaluru,Self-Employed,23300.0,725.0
+C00301,35,Bengaluru,Salaried,34400.0,738.0
+C00302,53,Bengaluru,Salaried,84700.0,603.0
+C00303,21,Delhi,Salaried,67800.0,625.0
+C00304,55,Pune,Salaried,41600.0,798.0
+C00305,42,Pune,Self-Employed,86500.0,710.0
+C00306,26,Pune,Self-Employed,65300.0,649.0
+C00307,32,Delhi,Salaried,41400.0,681.0
+C00308,42,Bengaluru,Salaried,43300.0,766.0
+C00309,33,Mumbai,Salaried,54100.0,755.0
+C00310,25,Delhi,Salaried,32100.0,587.0
+C00311,46,Mumbai,Salaried,46700.0,804.0
+C00312,47,Bengaluru,Self-Employed,,758.0
+C00313,25,Pune,Salaried,21800.0,679.0
+C00314,31,Mumbai,Gig Worker,42800.0,607.0
+C00315,30,Jaipur,Salaried,40700.0,764.0
+C00316,46,Bengaluru,Salaried,74100.0,723.0
+C00317,49,Pune,Salaried,20300.0,588.0
+C00318,49,Bengaluru,Salaried,39300.0,674.0
+C00319,57,Bengaluru,Salaried,37500.0,880.0
+C00320,50,Bengaluru,Salaried,71800.0,691.0
+C00321,33,LUCKNOW ,Self-Employed,45700.0,638.0
+C00322,25,Bengaluru,Salaried,104600.0,619.0
+C00323,44,BENGALURU ,Self-Employed,62800.0,814.0
+C00324,56,Bengaluru,Self-Employed,38800.0,749.0
+C00325,59,Pune,Salaried,51900.0,789.0
+C00326,29,Delhi,Salaried,39800.0,707.0
+C00327,30,Bengaluru,Salaried,68600.0,778.0
+C00328,22,Bengaluru,Salaried,25600.0,631.0
+C00329,26,Lucknow,Self-Employed,32200.0,701.0
+C00330,42,Bengaluru,Gig Worker,57200.0,710.0
+C00331,42,Bengaluru,Salaried,81000.0,787.0
+C00332,35,Lucknow,Salaried,17300.0,712.0
+C00333,33,Bengaluru,Self-Employed,86600.0,646.0
+C00334,53,Delhi,Self-Employed,43800.0,694.0
+C00335,38,Delhi,Salaried,20000.0,573.0
+C00336,52,DELHI ,Self-Employed,12100.0,528.0
+C00337,58,Delhi,Salaried,23400.0,748.0
+C00338,33,Mumbai,Salaried,46200.0,664.0
+C00339,28,Pune,Salaried,45300.0,672.0
+C00340,58,Pune,Salaried,62000.0,748.0
+C00341,45,Delhi,Gig Worker,36400.0,788.0
+C00342,32,Bengaluru,Salaried,28300.0,727.0
+C00343,45,DELHI ,Salaried,38700.0,825.0
+C00344,41,Lucknow,Salaried,47300.0,725.0
+C00345,56,Delhi,Salaried,51700.0,711.0
+C00346,30,Bengaluru,Salaried,32700.0,707.0
+C00347,59,Mumbai,Salaried,70000.0,600.0
+C00348,57,Pune,Self-Employed,35300.0,757.0
+C00349,28,Mumbai,Salaried,31500.0,519.0
+C00350,27,Pune,Self-Employed,36500.0,649.0
+C00351,41,Mumbai,Salaried,75600.0,692.0
+C00352,22,Lucknow,Self-Employed,43900.0,635.0
+C00353,32,Bengaluru,Self-Employed,34100.0,658.0
+C00354,37,Pune,Salaried,70700.0,819.0
+C00355,58,Jaipur,Salaried,122300.0,767.0
+C00356,59,Lucknow,Gig Worker,51200.0,642.0
+C00357,26,MUMBAI ,Salaried,81200.0,657.0
+C00358,55,Mumbai,Self-Employed,74300.0,601.0
+C00359,24,Mumbai,Salaried,35500.0,739.0
+C00360,50,Mumbai,Salaried,47200.0,673.0
+C00361,53,Bengaluru,Salaried,26200.0,552.0
+C00362,55,LUCKNOW ,Gig Worker,42500.0,697.0
+C00363,29,Lucknow,Salaried,35200.0,721.0
+C00364,55,Bengaluru,Self-Employed,38900.0,757.0
+C00365,25,Bengaluru,Self-Employed,33300.0,685.0
+C00366,41,Jaipur,Salaried,41000.0,664.0
+C00367,39,Lucknow,Salaried,59200.0,829.0
+C00368,33,Delhi,Salaried,44200.0,690.0
+C00369,21,Bengaluru,Salaried,20200.0,740.0
+C00370,51,Jaipur,Self-Employed,33300.0,652.0
+C00371,34,Mumbai,Salaried,23500.0,738.0
+C00372,46,Mumbai,Salaried,52000.0,588.0
+C00373,36,Lucknow,Self-Employed,58500.0,658.0
+C00374,35,Lucknow,Salaried,52300.0,605.0
+C00375,55,Lucknow,Salaried,32700.0,648.0
+C00376,24,Jaipur,Salaried,52100.0,778.0
+C00377,49,Mumbai,Salaried,37700.0,647.0
+C00378,50,Mumbai,Self-Employed,27900.0,740.0
+C00379,35,Bengaluru,Salaried,65100.0,796.0
+C00380,31,Bengaluru,Salaried,,688.0
+C00381,21,Bengaluru,Salaried,71500.0,760.0
+C00382,57,Bengaluru,Salaried,35500.0,727.0
+C00383,57,Mumbai,Self-Employed,79300.0,698.0
+C00384,30,Pune,Salaried,37300.0,743.0
+C00385,22,Mumbai,Self-Employed,62600.0,819.0
+C00386,25,Mumbai,Self-Employed,37100.0,645.0
+C00387,23,Delhi,Salaried,42200.0,623.0
+C00388,53,Delhi,Self-Employed,15700.0,619.0
+C00389,55,JAIPUR ,Salaried,40700.0,760.0
+C00390,26,Bengaluru,Gig Worker,48600.0,769.0
+C00391,50,Mumbai,Salaried,38800.0,652.0
+C00392,27,Pune,Salaried,102800.0,540.0
+C00393,35,Bengaluru,Salaried,,643.0
+C00394,44,Delhi,Salaried,36200.0,728.0
+C00395,49,Mumbai,Self-Employed,31000.0,685.0
+C00396,55,Delhi,Salaried,36200.0,703.0
+C00397,22,Pune,Salaried,74200.0,653.0
+C00398,28,Mumbai,Salaried,90700.0,761.0
+C00399,31,DELHI ,Gig Worker,34000.0,714.0
+C00400,33,Delhi,Self-Employed,33700.0,731.0
+C00401,59,Bengaluru,Salaried,27700.0,701.0
+C00402,51,Delhi,Salaried,83900.0,727.0
+C00403,33,Jaipur,Salaried,77200.0,722.0
+C00404,58,Delhi,Gig Worker,44500.0,625.0
+C00405,40,Bengaluru,Self-Employed,24900.0,716.0
+C00406,40,Bengaluru,Salaried,25900.0,745.0
+C00407,37,Bengaluru,Gig Worker,50400.0,771.0
+C00408,26,DELHI ,Salaried,59700.0,719.0
+C00409,57,Jaipur,Self-Employed,18400.0,622.0
+C00410,21,Lucknow,Salaried,40400.0,633.0
+C00411,27,Delhi,Salaried,96600.0,660.0
+C00412,29,Delhi,Salaried,42300.0,703.0
+C00413,31,Lucknow,Salaried,91200.0,681.0
+C00414,26,Bengaluru,Gig Worker,62400.0,611.0
+C00415,21,Delhi,Salaried,28600.0,611.0
+C00416,47,Delhi,Self-Employed,40900.0,543.0
+C00417,58,PUNE ,Self-Employed,44000.0,472.0
+C00418,25,Pune,Self-Employed,30400.0,681.0
+C00419,32,Bengaluru,Gig Worker,30100.0,852.0
+C00420,40,Lucknow,Salaried,91900.0,816.0
+C00421,57,Bengaluru,Salaried,30000.0,622.0
+C00422,48,Mumbai,Salaried,75800.0,700.0
+C00423,50,Bengaluru,Salaried,38300.0,587.0
+C00424,43,Mumbai,Gig Worker,46100.0,598.0
+C00425,37,Mumbai,Salaried,60000.0,606.0
+C00426,28,Delhi,Salaried,35600.0,674.0
+C00427,54,Mumbai,Salaried,60200.0,677.0
+C00428,52,PUNE ,Salaried,18600.0,708.0
+C00429,21,Delhi,Self-Employed,56800.0,736.0
+C00430,48,Mumbai,Salaried,15400.0,666.0
+C00431,24,Pune,Self-Employed,42100.0,693.0
+C00432,49,Bengaluru,Self-Employed,68500.0,613.0
+C00433,53,Pune,Self-Employed,61700.0,596.0
+C00434,26,JAIPUR ,Salaried,26000.0,585.0
+C00435,37,PUNE ,Self-Employed,27500.0,735.0
+C00436,25,Delhi,Salaried,34200.0,666.0
+C00437,43,BENGALURU ,Salaried,50700.0,559.0
+C00438,57,Bengaluru,Self-Employed,18700.0,686.0
+C00439,24,Mumbai,Self-Employed,46400.0,603.0
+C00440,36,Delhi,Salaried,53600.0,806.0
+C00441,58,MUMBAI ,Self-Employed,41100.0,649.0
+C00442,32,Bengaluru,Salaried,59100.0,738.0
+C00443,26,Mumbai,Salaried,51600.0,766.0
+C00444,40,DELHI ,Gig Worker,36500.0,623.0
+C00445,40,Jaipur,Salaried,,695.0
+C00446,46,Lucknow,Self-Employed,49500.0,729.0
+C00447,33,Delhi,Salaried,30400.0,698.0
+C00448,58,Lucknow,Self-Employed,,715.0
+C00449,41,Delhi,Self-Employed,57800.0,597.0
+C00450,32,Lucknow,Self-Employed,88200.0,729.0
+C00451,58,Lucknow,Salaried,45800.0,656.0
+C00452,57,Delhi,Self-Employed,59800.0,714.0
+C00453,40,Pune,Salaried,24300.0,754.0
+C00454,21,LUCKNOW ,Gig Worker,52100.0,737.0
+C00455,44,Lucknow,Salaried,45400.0,714.0
+C00456,42,Lucknow,Salaried,81100.0,735.0
+C00457,26,Bengaluru,Self-Employed,36600.0,738.0
+C00458,45,Delhi,Salaried,41800.0,795.0
+C00459,53,Jaipur,Salaried,75100.0,688.0
+C00460,25,Bengaluru,Self-Employed,44700.0,701.0
+C00461,49,Bengaluru,Salaried,28300.0,755.0
+C00462,26,Mumbai,Salaried,147000.0,656.0
+C00463,50,Bengaluru,Salaried,28700.0,597.0
+C00464,37,Delhi,Salaried,45300.0,725.0
+C00465,21,Pune,Salaried,54500.0,676.0
+C00466,58,Delhi,Salaried,52600.0,605.0
+C00467,27,Pune,Salaried,42800.0,725.0
+C00468,44,Jaipur,Salaried,42900.0,790.0
+C00469,28,Bengaluru,Salaried,42000.0,576.0
+C00470,57,Bengaluru,Self-Employed,28200.0,762.0
+C00471,49,MUMBAI ,Self-Employed,122700.0,512.0
+C00472,52,Lucknow,Salaried,42200.0,662.0
+C00473,37,Pune,Salaried,61000.0,819.0
+C00474,39,Mumbai,Gig Worker,,667.0
+C00475,45,Delhi,Salaried,39700.0,696.0
+C00476,51,Delhi,Salaried,38000.0,743.0
+C00477,54,Bengaluru,Salaried,23200.0,570.0
+C00478,21,Lucknow,Salaried,43400.0,695.0
+C00479,46,Pune,Self-Employed,38800.0,694.0
+C00480,25,Delhi,Gig Worker,79000.0,820.0
+C00481,32,Jaipur,Gig Worker,27200.0,603.0
+C00482,53,Mumbai,Salaried,36000.0,663.0
+C00483,30,Jaipur,Salaried,31100.0,625.0
+C00484,52,Mumbai,Salaried,89200.0,618.0
+C00485,39,Bengaluru,Salaried,31500.0,769.0
+C00486,30,Lucknow,Salaried,60100.0,692.0
+C00487,34,Mumbai,Self-Employed,72200.0,651.0
+C00488,41,Pune,Salaried,43700.0,654.0
+C00489,50,Lucknow,Gig Worker,25100.0,651.0
+C00490,44,Delhi,Salaried,25200.0,657.0
+C00491,57,Delhi,Salaried,68700.0,601.0
+C00492,54,PUNE ,Self-Employed,26400.0,672.0
+C00493,50,Mumbai,Self-Employed,55600.0,665.0
+C00494,44,Delhi,Salaried,49100.0,637.0
+C00495,32,Bengaluru,Salaried,55300.0,701.0
+C00496,37,Pune,Salaried,,707.0
+C00497,25,Mumbai,Salaried,30600.0,651.0
+C00498,35,Mumbai,Salaried,,680.0
+C00499,57,JAIPUR ,Salaried,64300.0,841.0
+C00500,37,Bengaluru,Self-Employed,35100.0,838.0
+C00501,25,Jaipur,Salaried,13500.0,616.0
+C00502,46,Bengaluru,Self-Employed,62400.0,626.0
+C00503,58,Lucknow,Self-Employed,29300.0,616.0
+C00504,54,Pune,Salaried,57500.0,764.0
+C00505,31,Delhi,Salaried,87300.0,662.0
+C00506,38,JAIPUR ,Salaried,47000.0,707.0
+C00507,41,Bengaluru,Self-Employed,73000.0,830.0
+C00508,30,Delhi,Self-Employed,50000.0,689.0
+C00509,31,Delhi,Self-Employed,95300.0,739.0
+C00510,30,Pune,Salaried,28900.0,726.0
+C00511,59,Delhi,Salaried,46500.0,649.0
+C00512,50,Mumbai,Salaried,63100.0,764.0
+C00513,53,Delhi,Salaried,42800.0,631.0
+C00514,52,Bengaluru,Self-Employed,78300.0,784.0
+C00515,58,Mumbai,Salaried,38400.0,649.0
+C00516,25,Bengaluru,Salaried,118300.0,657.0
+C00517,55,Mumbai,Salaried,121200.0,614.0
+C00518,23,Delhi,Salaried,52900.0,625.0
+C00519,39,Bengaluru,Self-Employed,59800.0,660.0
+C00520,44,Mumbai,Salaried,79700.0,520.0
+C00521,34,Pune,Gig Worker,27300.0,674.0
+C00522,26,Delhi,Self-Employed,25800.0,654.0
+C00523,28,Delhi,Gig Worker,82100.0,745.0
+C00524,53,Mumbai,Self-Employed,52700.0,720.0
+C00525,33,Bengaluru,Self-Employed,42100.0,640.0
+C00526,33,Mumbai,Self-Employed,46900.0,658.0
+C00527,57,Jaipur,Salaried,15900.0,674.0
+C00528,26,Mumbai,Salaried,42800.0,794.0
+C00529,56,Bengaluru,Salaried,33200.0,632.0
+C00530,56,Bengaluru,Salaried,70500.0,640.0
+C00531,44,Delhi,Salaried,73000.0,611.0
+C00532,27,Bengaluru,Self-Employed,60400.0,586.0
+C00533,27,Mumbai,Salaried,55700.0,711.0
+C00534,32,Mumbai,Salaried,23800.0,704.0
+C00535,43,Delhi,Self-Employed,60800.0,780.0
+C00536,26,Jaipur,Salaried,61900.0,763.0
+C00537,38,Lucknow,Gig Worker,81700.0,858.0
+C00538,25,Delhi,Salaried,121000.0,685.0
+C00539,42,Bengaluru,Gig Worker,21800.0,672.0
+C00540,21,Pune,Self-Employed,39200.0,599.0
+C00541,48,Mumbai,Salaried,33400.0,739.0
+C00542,23,Jaipur,Salaried,50400.0,698.0
+C00543,28,Bengaluru,Salaried,,736.0
+C00544,27,Lucknow,Salaried,42000.0,610.0
+C00545,53,Lucknow,Salaried,74000.0,715.0
+C00546,23,Delhi,Gig Worker,28400.0,704.0
+C00547,37,Bengaluru,Salaried,29200.0,700.0
+C00548,44,Bengaluru,Self-Employed,29400.0,642.0
+C00549,41,Delhi,Salaried,39700.0,773.0
+C00550,47,Mumbai,Gig Worker,26800.0,834.0
+C00551,52,Lucknow,Salaried,45600.0,612.0
+C00552,36,Delhi,Salaried,43300.0,740.0
+C00553,53,Bengaluru,Salaried,32700.0,489.0
+C00554,33,Jaipur,Salaried,69100.0,737.0
+C00555,59,Mumbai,Self-Employed,45400.0,559.0
+C00556,40,Bengaluru,Salaried,75200.0,653.0
+C00557,49,Lucknow,Salaried,42700.0,598.0
+C00558,55,Bengaluru,Salaried,46100.0,675.0
+C00559,51,Delhi,Self-Employed,36200.0,749.0
+C00560,54,Delhi,Salaried,46500.0,560.0
+C00561,41,Lucknow,Salaried,64200.0,665.0
+C00562,22,Mumbai,Salaried,38800.0,654.0
+C00563,40,Bengaluru,Salaried,58900.0,801.0
+C00564,28,Delhi,Salaried,32300.0,720.0
+C00565,55,Mumbai,Gig Worker,65600.0,608.0
+C00566,30,Lucknow,Salaried,35900.0,657.0
+C00567,29,Bengaluru,Self-Employed,68400.0,799.0
+C00568,30,Lucknow,Salaried,47900.0,740.0
+C00569,46,MUMBAI ,Salaried,92500.0,626.0
+C00570,43,Bengaluru,Salaried,27700.0,671.0
+C00571,58,Jaipur,Salaried,24000.0,674.0
+C00572,37,Bengaluru,Salaried,35300.0,652.0
+C00573,32,Mumbai,Salaried,25000.0,570.0
+C00574,22,JAIPUR ,Salaried,25000.0,643.0
+C00575,21,Mumbai,Gig Worker,61700.0,787.0
+C00576,35,Bengaluru,Salaried,46500.0,663.0
+C00577,57,Lucknow,Salaried,37600.0,683.0
+C00578,41,Delhi,Salaried,39200.0,700.0
+C00579,55,Mumbai,Salaried,35600.0,845.0
+C00580,24,Delhi,Self-Employed,98000.0,691.0
+C00581,24,Mumbai,Salaried,33500.0,767.0
+C00582,53,Delhi,Salaried,25700.0,648.0
+C00583,25,Pune,Salaried,66700.0,672.0
+C00584,23,Delhi,Salaried,42300.0,691.0
+C00585,36,Pune,Gig Worker,116700.0,636.0
+C00586,57,Mumbai,Salaried,36800.0,676.0
+C00587,47,Mumbai,Self-Employed,68200.0,752.0
+C00588,24,Mumbai,Salaried,75900.0,634.0
+C00589,53,Pune,Gig Worker,36900.0,690.0
+C00590,53,Bengaluru,Salaried,33400.0,740.0
+C00591,52,Mumbai,Salaried,65100.0,632.0
+C00592,56,Jaipur,Self-Employed,60400.0,767.0
+C00593,30,Bengaluru,Salaried,24700.0,695.0
+C00594,59,Delhi,Salaried,28100.0,678.0
+C00595,33,Lucknow,Gig Worker,,549.0
+C00596,52,Mumbai,Salaried,61000.0,664.0
+C00597,43,Delhi,Self-Employed,41400.0,716.0
+C00598,51,Bengaluru,Self-Employed,43300.0,812.0
+C00599,45,Delhi,Self-Employed,21800.0,730.0
+C00600,46,Mumbai,Self-Employed,28400.0,769.0
+C00601,45,Pune,Salaried,37600.0,605.0
+C00602,51,Delhi,Salaried,34500.0,681.0
+C00603,49,Jaipur,Salaried,49200.0,775.0
+C00604,26,Lucknow,Self-Employed,60600.0,628.0
+C00605,53,Bengaluru,Self-Employed,129500.0,758.0
+C00606,41,PUNE ,Salaried,46200.0,741.0
+C00607,33,Pune,Salaried,77000.0,709.0
+C00608,41,Lucknow,Salaried,32100.0,667.0
+C00609,58,Mumbai,Salaried,,621.0
+C00610,54,Delhi,Self-Employed,39800.0,814.0
+C00611,53,Bengaluru,Salaried,22700.0,734.0
+C00612,39,Bengaluru,Self-Employed,46900.0,714.0
+C00613,51,Delhi,Self-Employed,32800.0,661.0
+C00614,36,Bengaluru,Gig Worker,19400.0,693.0
+C00615,47,Delhi,Salaried,101800.0,702.0
+C00616,45,LUCKNOW ,Gig Worker,36600.0,718.0
+C00617,30,Mumbai,Self-Employed,22300.0,741.0
+C00618,31,Delhi,Self-Employed,69900.0,635.0
+C00619,23,Delhi,Salaried,33600.0,587.0
+C00620,26,Mumbai,Salaried,76200.0,696.0
+C00621,37,Mumbai,Self-Employed,33500.0,568.0
+C00622,39,Delhi,Salaried,36600.0,667.0
+C00623,27,Mumbai,Salaried,54500.0,654.0
+C00624,37,Delhi,Salaried,60900.0,724.0
+C00625,44,Mumbai,Salaried,65900.0,829.0
+C00626,30,Mumbai,Salaried,44800.0,554.0
+C00627,34,Mumbai,Salaried,59200.0,849.0
+C00628,35,Mumbai,Salaried,65200.0,674.0
+C00629,40,Delhi,Gig Worker,51000.0,714.0
+C00630,35,Delhi,Gig Worker,43700.0,591.0
+C00631,49,Delhi,Salaried,24300.0,760.0
+C00632,33,Pune,Salaried,61100.0,693.0
+C00633,37,Lucknow,Salaried,47500.0,686.0
+C00634,35,Lucknow,Salaried,38700.0,554.0
+C00635,28,Bengaluru,Gig Worker,82900.0,695.0
+C00636,47,Bengaluru,Salaried,24500.0,749.0
+C00637,30,Mumbai,Salaried,97700.0,673.0
+C00638,32,Pune,Salaried,46200.0,772.0
+C00639,51,Pune,Salaried,53800.0,769.0
+C00640,58,Jaipur,Self-Employed,39000.0,645.0
+C00641,47,Lucknow,Self-Employed,22000.0,802.0
+C00642,56,Mumbai,Salaried,43800.0,693.0
+C00643,54,Pune,Salaried,54200.0,693.0
+C00644,39,Jaipur,Gig Worker,63200.0,697.0
+C00645,51,Mumbai,Salaried,42700.0,695.0
+C00646,33,Lucknow,Self-Employed,17400.0,506.0
+C00647,38,Delhi,Gig Worker,23300.0,677.0
+C00648,41,Lucknow,Salaried,117400.0,595.0
+C00649,58,Pune,Gig Worker,28500.0,804.0
+C00650,54,Delhi,Salaried,88600.0,801.0
+C00651,40,PUNE ,Self-Employed,,750.0
+C00652,46,Delhi,Salaried,43000.0,673.0
+C00653,28,Pune,Salaried,61800.0,619.0
+C00654,52,Jaipur,Salaried,32200.0,644.0
+C00655,42,Bengaluru,Salaried,95500.0,826.0
+C00656,41,Jaipur,Salaried,48200.0,642.0
+C00657,50,Delhi,Salaried,57400.0,525.0
+C00658,45,Mumbai,Salaried,41300.0,762.0
+C00659,23,Mumbai,Salaried,62700.0,795.0
+C00660,32,Delhi,Salaried,94900.0,806.0
+C00661,27,Bengaluru,Gig Worker,44000.0,763.0
+C00662,49,Mumbai,Gig Worker,101600.0,774.0
+C00663,22,Mumbai,Salaried,35400.0,694.0
+C00664,28,Mumbai,Salaried,65800.0,545.0
+C00665,44,Jaipur,Self-Employed,58100.0,692.0
+C00666,48,Mumbai,Self-Employed,28800.0,734.0
+C00667,40,Lucknow,Salaried,51300.0,681.0
+C00668,54,Mumbai,Self-Employed,46800.0,677.0
+C00669,56,Mumbai,Salaried,31800.0,623.0
+C00670,26,Bengaluru,Salaried,54800.0,620.0
+C00671,58,Mumbai,Self-Employed,49800.0,819.0
+C00672,44,Mumbai,Self-Employed,45100.0,821.0
+C00673,45,Bengaluru,Self-Employed,45200.0,690.0
+C00674,24,Delhi,Salaried,44800.0,710.0
+C00675,45,Mumbai,Salaried,,621.0
+C00676,49,BENGALURU ,Salaried,49700.0,735.0
+C00677,43,Mumbai,Salaried,34900.0,813.0
+C00678,24,Jaipur,Salaried,154100.0,583.0
+C00679,41,Mumbai,Salaried,24700.0,722.0
+C00680,57,Lucknow,Salaried,35800.0,728.0
+C00681,49,Jaipur,Self-Employed,37100.0,727.0
+C00682,26,Lucknow,Salaried,116800.0,805.0
+C00683,58,Jaipur,Salaried,25700.0,833.0
+C00684,58,Delhi,Self-Employed,56500.0,674.0
+C00685,27,Bengaluru,Salaried,52100.0,737.0
+C00686,52,Delhi,Self-Employed,54200.0,696.0
+C00687,36,Jaipur,Salaried,81300.0,646.0
+C00688,44,Bengaluru,Salaried,80600.0,709.0
+C00689,38,Mumbai,Gig Worker,38100.0,737.0
+C00690,51,Lucknow,Salaried,50900.0,705.0
+C00691,59,Delhi,Self-Employed,20200.0,628.0
+C00692,52,Bengaluru,Self-Employed,48800.0,658.0
+C00693,57,Pune,Salaried,32600.0,658.0
+C00694,57,Delhi,Self-Employed,42900.0,631.0
+C00695,24,Bengaluru,Gig Worker,21800.0,712.0
+C00696,30,Jaipur,Gig Worker,55900.0,719.0
+C00697,49,DELHI ,Salaried,21700.0,759.0
+C00698,44,Bengaluru,Salaried,49800.0,630.0
+C00699,22,Mumbai,Self-Employed,26900.0,650.0
+C00700,24,Pune,Salaried,31800.0,799.0
+C00701,41,Delhi,Salaried,78400.0,678.0
+C00702,45,Lucknow,Salaried,60800.0,692.0
+C00703,27,Lucknow,Salaried,78200.0,678.0
+C00704,27,Delhi,Salaried,94100.0,769.0
+C00705,26,Mumbai,Salaried,32900.0,772.0
+C00706,43,Bengaluru,Salaried,91500.0,768.0
+C00707,21,Pune,Salaried,24100.0,692.0
+C00708,43,Bengaluru,Gig Worker,65200.0,629.0
+C00709,39,Delhi,Salaried,37300.0,825.0
+C00710,39,Delhi,Salaried,30700.0,750.0
+C00711,47,Lucknow,Salaried,61500.0,658.0
+C00712,41,Bengaluru,Salaried,71300.0,790.0
+C00713,49,Jaipur,Gig Worker,70400.0,653.0
+C00714,50,Bengaluru,Gig Worker,51400.0,789.0
+C00715,56,Lucknow,Salaried,49500.0,793.0
+C00716,52,Delhi,Salaried,59100.0,625.0
+C00717,41,Delhi,Salaried,53500.0,731.0
+C00718,40,Lucknow,Salaried,59500.0,745.0
+C00719,30,Lucknow,Salaried,51100.0,873.0
+C00720,44,Mumbai,Salaried,68100.0,638.0
+C00721,26,Mumbai,Salaried,22400.0,790.0
+C00722,57,Bengaluru,Salaried,44000.0,691.0
+C00723,53,Mumbai,Salaried,25000.0,603.0
+C00724,25,Delhi,Salaried,52800.0,682.0
+C00725,51,LUCKNOW ,Salaried,97600.0,690.0
+C00726,25,Mumbai,Salaried,37700.0,616.0
+C00727,49,Pune,Salaried,49400.0,712.0
+C00728,24,Delhi,Salaried,65500.0,757.0
+C00729,40,Delhi,Salaried,18400.0,707.0
+C00730,46,Pune,Salaried,36900.0,652.0
+C00731,49,Mumbai,Self-Employed,54900.0,680.0
+C00732,37,Pune,Gig Worker,12700.0,690.0
+C00733,56,Delhi,Salaried,30000.0,705.0
+C00734,51,Lucknow,Salaried,76500.0,768.0
+C00735,29,Pune,Self-Employed,73200.0,709.0
+C00736,47,Jaipur,Self-Employed,55200.0,592.0
+C00737,49,Delhi,Salaried,69400.0,651.0
+C00738,34,Mumbai,Salaried,51400.0,702.0
+C00739,49,Mumbai,Salaried,59900.0,769.0
+C00740,56,Bengaluru,Salaried,40500.0,781.0
+C00741,52,Mumbai,Salaried,49100.0,814.0
+C00742,50,Delhi,Salaried,35100.0,699.0
+C00743,45,Mumbai,Salaried,82300.0,743.0
+C00744,31,Mumbai,Salaried,,588.0
+C00745,52,MUMBAI ,Salaried,86800.0,720.0
+C00746,35,Delhi,Self-Employed,38800.0,615.0
+C00747,41,Mumbai,Salaried,30400.0,686.0
+C00748,33,Bengaluru,Salaried,,880.0
+C00749,33,Mumbai,Salaried,59600.0,711.0
+C00750,27,Mumbai,Self-Employed,54100.0,630.0
+C00751,58,Bengaluru,Salaried,35100.0,719.0
+C00752,26,Pune,Salaried,56500.0,654.0
+C00753,24,Mumbai,Salaried,28600.0,623.0
+C00754,57,Bengaluru,Self-Employed,62000.0,837.0
+C00755,42,Lucknow,Self-Employed,,765.0
+C00756,38,Bengaluru,Gig Worker,97100.0,714.0
+C00757,49,Lucknow,Self-Employed,,663.0
+C00758,35,Jaipur,Salaried,25000.0,668.0
+C00759,25,DELHI ,Salaried,51000.0,798.0
+C00760,49,Mumbai,Salaried,122100.0,711.0
+C00761,27,Pune,Self-Employed,31500.0,474.0
+C00762,42,Lucknow,Salaried,45400.0,859.0
+C00763,58,BENGALURU ,Salaried,88100.0,703.0
+C00764,57,Delhi,Gig Worker,61600.0,714.0
+C00765,35,Bengaluru,Salaried,142400.0,766.0
+C00766,51,Delhi,Salaried,33500.0,723.0
+C00767,44,Pune,Salaried,29900.0,742.0
+C00768,39,Bengaluru,Self-Employed,80900.0,660.0
+C00769,26,Pune,Gig Worker,,604.0
+C00770,35,JAIPUR ,Salaried,42700.0,710.0
+C00771,46,Bengaluru,Gig Worker,45300.0,790.0
+C00772,59,Bengaluru,Gig Worker,,645.0
+C00773,21,Pune,Self-Employed,61500.0,639.0
+C00774,48,Jaipur,Self-Employed,57300.0,775.0
+C00775,54,Jaipur,Salaried,38900.0,658.0
+C00776,58,Delhi,Self-Employed,80600.0,661.0
+C00777,37,Bengaluru,Salaried,285400.0,664.0
+C00778,25,Delhi,Self-Employed,63600.0,685.0
+C00779,31,Jaipur,Salaried,48800.0,580.0
+C00780,54,Pune,Self-Employed,26000.0,652.0
+C00781,55,Mumbai,Gig Worker,35000.0,706.0
+C00782,45,Delhi,Salaried,42400.0,706.0
+C00783,25,Mumbai,Gig Worker,36700.0,771.0
+C00784,25,Pune,Salaried,46300.0,819.0
+C00785,39,Delhi,Salaried,103800.0,796.0
+C00786,43,Delhi,Salaried,81700.0,754.0
+C00787,22,Jaipur,Self-Employed,43400.0,680.0
+C00788,47,Pune,Salaried,27100.0,646.0
+C00789,42,Delhi,Salaried,85100.0,691.0
+C00790,21,Mumbai,Self-Employed,45600.0,731.0
+C00791,24,Lucknow,Salaried,21400.0,748.0
+C00792,38,Pune,Salaried,64300.0,734.0
+C00793,49,BENGALURU ,Self-Employed,74000.0,682.0
+C00794,53,Mumbai,Self-Employed,15700.0,745.0
+C00795,37,Mumbai,Self-Employed,32200.0,778.0
+C00796,32,Delhi,Salaried,44400.0,752.0
+C00797,58,Pune,Gig Worker,64900.0,688.0
+C00798,38,Delhi,Salaried,37000.0,632.0
+C00799,33,DELHI ,Salaried,32100.0,630.0
+C00800,38,Pune,Salaried,64700.0,642.0
+C00801,21,Lucknow,Salaried,37800.0,708.0
+C00802,32,Pune,Self-Employed,59500.0,726.0
+C00803,41,BENGALURU ,Self-Employed,28300.0,591.0
+C00804,56,Bengaluru,Salaried,25400.0,655.0
+C00805,49,Mumbai,Salaried,65500.0,707.0
+C00806,51,Mumbai,Self-Employed,52200.0,627.0
+C00807,42,Bengaluru,Gig Worker,70600.0,720.0
+C00808,25,Mumbai,Salaried,36700.0,668.0
+C00809,36,Bengaluru,Salaried,32600.0,639.0
+C00810,59,Lucknow,Salaried,86000.0,694.0
+C00811,22,Lucknow,Salaried,23500.0,717.0
+C00812,55,Delhi,Salaried,81900.0,631.0
+C00813,47,Mumbai,Salaried,84500.0,673.0
+C00814,32,Delhi,Self-Employed,68700.0,723.0
+C00815,51,Mumbai,Salaried,34200.0,637.0
+C00816,53,Mumbai,Salaried,,574.0
+C00817,22,Delhi,Salaried,42400.0,582.0
+C00818,25,Pune,Gig Worker,26000.0,661.0
+C00819,46,Bengaluru,Salaried,30200.0,598.0
+C00820,59,Lucknow,Salaried,62300.0,666.0
+C00821,21,Delhi,Salaried,62500.0,807.0
+C00822,46,Delhi,Self-Employed,29100.0,593.0
+C00823,26,Mumbai,Self-Employed,63200.0,670.0
+C00824,46,Delhi,Salaried,57200.0,839.0
+C00825,45,Mumbai,Salaried,92000.0,719.0
+C00826,24,Lucknow,Salaried,60200.0,664.0
+C00827,47,Delhi,Self-Employed,75100.0,679.0
+C00828,55,Delhi,Gig Worker,57800.0,720.0
+C00829,54,Bengaluru,Salaried,72500.0,809.0
+C00830,22,Bengaluru,Salaried,26100.0,653.0
+C00831,30,Bengaluru,Self-Employed,44100.0,637.0
+C00832,30,Mumbai,Self-Employed,45800.0,593.0
+C00833,38,Jaipur,Salaried,41800.0,697.0
+C00834,26,Delhi,Salaried,56900.0,592.0
+C00835,54,Mumbai,Salaried,62000.0,658.0
+C00836,51,Pune,Self-Employed,55600.0,626.0
+C00837,52,Jaipur,Self-Employed,43100.0,765.0
+C00838,28,Mumbai,Self-Employed,33500.0,654.0
+C00839,21,Bengaluru,Self-Employed,76400.0,718.0
+C00840,56,Delhi,Salaried,54600.0,578.0
+C00841,32,Delhi,Salaried,29500.0,699.0
+C00842,46,DELHI ,Salaried,42700.0,606.0
+C00843,56,Pune,Self-Employed,21300.0,660.0
+C00844,22,Mumbai,Salaried,47400.0,845.0
+C00845,21,Pune,Salaried,42600.0,755.0
+C00846,21,Delhi,Salaried,36000.0,681.0
+C00847,27,Jaipur,Self-Employed,95100.0,880.0
+C00848,23,Jaipur,Self-Employed,27700.0,626.0
+C00849,52,Delhi,Self-Employed,64100.0,772.0
+C00850,44,Delhi,Salaried,124700.0,583.0
+C00851,59,Delhi,Gig Worker,75700.0,673.0
+C00852,52,Jaipur,Self-Employed,46000.0,596.0
+C00853,58,Mumbai,Self-Employed,28000.0,708.0
+C00854,30,Bengaluru,Self-Employed,25300.0,694.0
+C00855,32,Mumbai,Gig Worker,38700.0,668.0
+C00856,54,Jaipur,Gig Worker,34200.0,766.0
+C00857,30,Bengaluru,Salaried,33700.0,650.0
+C00858,23,Bengaluru,Salaried,,713.0
+C00859,47,Lucknow,Salaried,44500.0,747.0
+C00860,52,Delhi,Self-Employed,,586.0
+C00861,58,Jaipur,Self-Employed,26700.0,638.0
+C00862,57,Delhi,Salaried,34300.0,694.0
+C00863,25,Bengaluru,Salaried,43400.0,734.0
+C00864,51,Jaipur,Gig Worker,42700.0,789.0
+C00865,53,Pune,Gig Worker,106600.0,675.0
+C00866,48,Pune,Gig Worker,51800.0,668.0
+C00867,52,Mumbai,Salaried,22600.0,629.0
+C00868,53,Mumbai,Self-Employed,56300.0,713.0
+C00869,38,Mumbai,Self-Employed,59600.0,669.0
+C00870,22,Bengaluru,Salaried,44100.0,671.0
+C00871,38,Bengaluru,Salaried,27000.0,683.0
+C00872,28,Mumbai,Gig Worker,102900.0,729.0
+C00873,25,Mumbai,Salaried,28800.0,651.0
+C00874,25,Mumbai,Salaried,62800.0,636.0
+C00875,48,Mumbai,Self-Employed,51000.0,720.0
+C00876,40,Delhi,Self-Employed,61100.0,478.0
+C00877,42,Jaipur,Salaried,100500.0,648.0
+C00878,50,Bengaluru,Self-Employed,60000.0,609.0
+C00879,42,Delhi,Salaried,36300.0,774.0
+C00880,45,Pune,Self-Employed,76700.0,659.0
+C00881,24,Jaipur,Salaried,35100.0,651.0
+C00882,54,Mumbai,Self-Employed,,687.0
+C00883,38,Delhi,Self-Employed,26100.0,648.0
+C00884,27,Delhi,Salaried,29300.0,662.0
+C00885,52,Delhi,Salaried,47700.0,697.0
+C00886,49,Pune,Self-Employed,55000.0,660.0
+C00887,23,Lucknow,Salaried,21700.0,660.0
+C00888,28,Delhi,Salaried,58300.0,619.0
+C00889,21,Pune,Salaried,32200.0,609.0
+C00890,31,Delhi,Gig Worker,82900.0,694.0
+C00891,24,Bengaluru,Salaried,39800.0,711.0
+C00892,48,Pune,Salaried,28100.0,590.0
+C00893,41,Mumbai,Gig Worker,48200.0,743.0
+C00894,59,Delhi,Salaried,30900.0,743.0
+C00895,50,Bengaluru,Salaried,82500.0,758.0
+C00896,44,Lucknow,Salaried,46600.0,711.0
+C00897,40,Mumbai,Salaried,43600.0,735.0
+C00898,23,Delhi,Salaried,60900.0,843.0
+C00899,23,Delhi,Self-Employed,29700.0,669.0
+C00900,45,Bengaluru,Salaried,26100.0,617.0
+C00901,21,Bengaluru,Self-Employed,56000.0,583.0
+C00902,22,Jaipur,Salaried,28400.0,813.0
+C00903,29,Pune,Salaried,28400.0,814.0
+C00904,55,Lucknow,Salaried,68000.0,625.0
+C00905,38,Jaipur,Salaried,59100.0,639.0
+C00906,48,Mumbai,Self-Employed,26500.0,667.0
+C00907,37,Bengaluru,Salaried,35300.0,776.0
+C00908,27,Mumbai,Salaried,31000.0,600.0
+C00909,35,Mumbai,Salaried,103700.0,552.0
+C00910,24,Lucknow,Self-Employed,70100.0,842.0
+C00911,51,Pune,Salaried,38600.0,712.0
+C00912,28,Lucknow,Self-Employed,60400.0,722.0
+C00913,35,MUMBAI ,Salaried,25300.0,676.0
+C00914,59,Bengaluru,Salaried,34500.0,723.0
+C00915,44,Bengaluru,Self-Employed,48900.0,584.0
+C00916,38,Delhi,Salaried,57200.0,631.0
+C00917,42,Mumbai,Salaried,44600.0,697.0
+C00918,51,Bengaluru,Gig Worker,52100.0,531.0
+C00919,30,Delhi,Salaried,48300.0,669.0
+C00920,45,Lucknow,Salaried,43300.0,665.0
+C00921,55,Delhi,Salaried,40800.0,669.0
+C00922,43,Delhi,Salaried,38500.0,651.0
+C00923,38,Pune,Self-Employed,51800.0,620.0
+C00924,26,Delhi,Salaried,56100.0,562.0
+C00925,30,Lucknow,Gig Worker,51000.0,700.0
+C00926,57,PUNE ,Self-Employed,27400.0,669.0
+C00927,42,Delhi,Gig Worker,29700.0,594.0
+C00928,32,PUNE ,Self-Employed,55800.0,694.0
+C00929,37,Bengaluru,Gig Worker,90400.0,669.0
+C00930,43,Pune,Self-Employed,,658.0
+C00931,41,Jaipur,Salaried,38700.0,539.0
+C00932,48,Pune,Salaried,51600.0,738.0
+C00933,31,Bengaluru,Self-Employed,28000.0,604.0
+C00934,46,Mumbai,Salaried,84000.0,694.0
+C00935,38,Pune,Self-Employed,50700.0,633.0
+C00936,57,LUCKNOW ,Salaried,34500.0,663.0
+C00937,27,Bengaluru,Self-Employed,43300.0,771.0
+C00938,26,Pune,Salaried,36800.0,727.0
+C00939,39,Mumbai,Gig Worker,84100.0,769.0
+C00940,40,Pune,Salaried,42600.0,713.0
+C00941,47,Lucknow,Salaried,50000.0,718.0
+C00942,36,Delhi,Self-Employed,,565.0
+C00943,56,Delhi,Self-Employed,33400.0,668.0
+C00944,39,Bengaluru,Self-Employed,50900.0,674.0
+C00945,26,Bengaluru,Gig Worker,52800.0,776.0
+C00946,25,Bengaluru,Salaried,23200.0,655.0
+C00947,58,Delhi,Self-Employed,52200.0,709.0
+C00948,26,Mumbai,Salaried,45700.0,706.0
+C00949,57,Bengaluru,Salaried,49400.0,771.0
+C00950,31,Bengaluru,Salaried,47400.0,681.0
+C00951,24,Pune,Salaried,52400.0,748.0
+C00952,32,Pune,Salaried,85100.0,571.0
+C00953,44,Pune,Self-Employed,27400.0,577.0
+C00954,37,Jaipur,Salaried,40000.0,530.0
+C00955,51,Bengaluru,Gig Worker,62900.0,745.0
+C00956,44,Bengaluru,Salaried,57900.0,737.0
+C00957,36,Bengaluru,Salaried,57300.0,753.0
+C00958,45,Delhi,Self-Employed,161000.0,643.0
+C00959,58,Mumbai,Salaried,61500.0,651.0
+C00960,37,Bengaluru,Salaried,77600.0,682.0
+C00961,26,Jaipur,Self-Employed,40600.0,791.0
+C00962,36,Pune,Salaried,29800.0,809.0
+C00963,53,Delhi,Salaried,40500.0,746.0
+C00964,29,Bengaluru,Self-Employed,64200.0,713.0
+C00965,58,Mumbai,Salaried,56000.0,783.0
+C00966,43,Pune,Self-Employed,55900.0,672.0
+C00967,44,Jaipur,Self-Employed,42300.0,663.0
+C00968,33,Bengaluru,Salaried,39400.0,681.0
+C00969,56,Bengaluru,Salaried,43000.0,621.0
+C00970,22,Mumbai,Salaried,64600.0,678.0
+C00971,32,Bengaluru,Self-Employed,68100.0,612.0
+C00972,37,Jaipur,Salaried,29600.0,762.0
+C00973,39,Pune,Gig Worker,65700.0,728.0
+C00974,39,Bengaluru,Salaried,34800.0,790.0
+C00975,26,Mumbai,Self-Employed,57600.0,576.0
+C00976,29,Delhi,Salaried,42800.0,823.0
+C00977,24,Delhi,Salaried,94300.0,580.0
+C00978,43,Delhi,Salaried,38600.0,606.0
+C00979,34,Mumbai,Salaried,50500.0,647.0
+C00980,43,Lucknow,Gig Worker,61300.0,782.0
+C00981,43,Bengaluru,Salaried,31500.0,706.0
+C00982,48,Mumbai,Salaried,45100.0,673.0
+C00983,42,Delhi,Salaried,41400.0,635.0
+C00984,46,Mumbai,Salaried,37000.0,594.0
+C00985,43,Jaipur,Gig Worker,38300.0,769.0
+C00986,46,Mumbai,Gig Worker,76900.0,746.0
+C00987,45,Pune,Gig Worker,35600.0,785.0
+C00988,33,Jaipur,Salaried,60200.0,718.0
+C00989,30,Delhi,Salaried,53700.0,505.0
+C00990,51,Bengaluru,Self-Employed,24900.0,603.0
+C00991,34,Lucknow,Salaried,58900.0,723.0
+C00992,42,Mumbai,Self-Employed,24700.0,664.0
+C00993,28,Delhi,Salaried,61900.0,651.0
+C00994,37,Lucknow,Salaried,37100.0,613.0
+C00995,41,Jaipur,Self-Employed,46800.0,756.0
+C00996,45,Bengaluru,Salaried,26000.0,722.0
+C00997,41,Bengaluru,Gig Worker,49300.0,725.0
+C00998,35,Delhi,Salaried,,646.0
+C00999,58,Jaipur,Salaried,32400.0,702.0
+C01000,40,Bengaluru,Salaried,35500.0,596.0
+C01001,52,Delhi,Salaried,57200.0,681.0
+C01002,49,Pune,Salaried,57900.0,513.0
+C01003,42,Lucknow,Salaried,15600.0,580.0
+C01004,55,Jaipur,Self-Employed,115500.0,667.0
+C01005,26,Mumbai,Gig Worker,59200.0,856.0
+C01006,56,Delhi,Salaried,63800.0,564.0
+C01007,54,Lucknow,Salaried,43700.0,603.0
+C01008,40,Lucknow,Salaried,20200.0,705.0
+C01009,49,Bengaluru,Self-Employed,63200.0,814.0
+C01010,41,Pune,Salaried,36200.0,704.0
+C01011,31,Bengaluru,Salaried,59600.0,739.0
+C01012,52,Mumbai,Salaried,42300.0,666.0
+C01013,30,Delhi,Salaried,,654.0
+C01014,33,Delhi,Salaried,32900.0,696.0
+C01015,41,Mumbai,Salaried,68800.0,644.0
+C01016,53,Jaipur,Gig Worker,27300.0,741.0
+C01017,35,Delhi,Salaried,128100.0,578.0
+C01018,40,Mumbai,Salaried,127700.0,752.0
+C01019,22,BENGALURU ,Salaried,97200.0,693.0
+C01020,25,Delhi,Salaried,82800.0,675.0
+C01021,23,Delhi,Salaried,44900.0,575.0
+C01022,23,Bengaluru,Salaried,78800.0,621.0
+C01023,54,Mumbai,Salaried,44700.0,774.0
+C01024,53,Bengaluru,Self-Employed,23200.0,675.0
+C01025,53,Lucknow,Salaried,,709.0
+C01026,23,Delhi,Gig Worker,77500.0,628.0
+C01027,24,Lucknow,Salaried,46000.0,688.0
+C01028,31,Lucknow,Salaried,26900.0,594.0
+C01029,43,Jaipur,Gig Worker,35800.0,697.0
+C01030,34,Bengaluru,Self-Employed,20500.0,716.0
+C01031,40,Bengaluru,Salaried,71300.0,712.0
+C01032,27,Bengaluru,Self-Employed,22700.0,627.0
+C01033,49,Pune,Salaried,53100.0,666.0
+C01034,33,Delhi,Salaried,31900.0,728.0
+C01035,23,Lucknow,Self-Employed,24500.0,675.0
+C01036,49,Bengaluru,Self-Employed,51900.0,670.0
+C01037,56,Jaipur,Salaried,40100.0,823.0
+C01038,21,Mumbai,Self-Employed,68000.0,623.0
+C01039,38,Delhi,Salaried,26400.0,766.0
+C01040,53,Bengaluru,Salaried,33200.0,609.0
+C01041,48,Bengaluru,Gig Worker,15900.0,736.0
+C01042,54,Mumbai,Salaried,17400.0,740.0
+C01043,37,Mumbai,Salaried,104700.0,654.0
+C01044,35,Mumbai,Salaried,119100.0,605.0
+C01045,48,Bengaluru,Salaried,48600.0,552.0
+C01046,26,Mumbai,Salaried,32200.0,647.0
+C01047,30,Lucknow,Gig Worker,40800.0,727.0
+C01048,44,DELHI ,Self-Employed,69100.0,615.0
+C01049,47,Mumbai,Self-Employed,37000.0,697.0
+C01050,25,Mumbai,Salaried,51900.0,587.0
+C01051,40,BENGALURU ,Salaried,46400.0,674.0
+C01052,35,Bengaluru,Salaried,36100.0,610.0
+C01053,40,Pune,Salaried,36800.0,685.0
+C01054,58,Lucknow,Salaried,53200.0,655.0
+C01055,23,Mumbai,Self-Employed,30000.0,607.0
+C01056,59,Pune,Gig Worker,57100.0,644.0
+C01057,38,Delhi,Salaried,37700.0,625.0
+C01058,51,Mumbai,Salaried,49400.0,598.0
+C01059,37,Bengaluru,Self-Employed,86900.0,766.0
+C01060,33,Delhi,Salaried,43200.0,665.0
+C01061,51,Bengaluru,Gig Worker,70500.0,536.0
+C01062,47,PUNE ,Salaried,20800.0,646.0
+C01063,26,Pune,Salaried,37700.0,754.0
+C01064,48,Bengaluru,Salaried,47200.0,637.0
+C01065,50,BENGALURU ,Gig Worker,110800.0,795.0
+C01066,36,Mumbai,Salaried,19300.0,630.0
+C01067,57,Delhi,Self-Employed,44700.0,725.0
+C01068,45,Delhi,Salaried,89800.0,763.0
+C01069,34,Pune,Salaried,32800.0,722.0
+C01070,21,Lucknow,Gig Worker,42400.0,594.0
+C01071,47,Delhi,Salaried,54100.0,624.0
+C01072,29,Bengaluru,Salaried,50700.0,772.0
+C01073,50,Pune,Salaried,94300.0,634.0
+C01074,41,Jaipur,Self-Employed,57100.0,758.0
+C01075,39,Bengaluru,Salaried,84800.0,660.0
+C01076,27,BENGALURU ,Salaried,39700.0,700.0
+C01077,48,Pune,Gig Worker,33400.0,593.0
+C01078,27,Jaipur,Self-Employed,42100.0,647.0
+C01079,37,Delhi,Self-Employed,27700.0,629.0
+C01080,53,Lucknow,Self-Employed,58000.0,706.0
+C01081,56,Delhi,Self-Employed,39200.0,697.0
+C01082,59,Jaipur,Salaried,34500.0,722.0
+C01083,58,Delhi,Salaried,58400.0,656.0
+C01084,42,Delhi,Self-Employed,27900.0,625.0
+C01085,28,Delhi,Self-Employed,66000.0,703.0
+C01086,53,Bengaluru,Gig Worker,37600.0,618.0
+C01087,52,Mumbai,Salaried,78600.0,765.0
+C01088,59,Delhi,Salaried,39100.0,682.0
+C01089,46,Bengaluru,Salaried,62000.0,667.0
+C01090,26,Mumbai,Self-Employed,50600.0,722.0
+C01091,40,Pune,Salaried,65200.0,685.0
+C01092,38,Lucknow,Self-Employed,49000.0,574.0
+C01093,53,Pune,Salaried,22100.0,616.0
+C01094,36,Delhi,Salaried,73400.0,764.0
+C01095,33,MUMBAI ,Salaried,44800.0,696.0
+C01096,24,Lucknow,Self-Employed,66500.0,572.0
+C01097,53,DELHI ,Gig Worker,63600.0,715.0
+C01098,50,Mumbai,Salaried,32900.0,651.0
+C01099,22,Lucknow,Salaried,30900.0,629.0
+C01100,37,Lucknow,Salaried,62600.0,610.0
+C01101,39,Mumbai,Salaried,40700.0,760.0
+C01102,39,Pune,Salaried,71100.0,552.0
+C01103,56,Bengaluru,Gig Worker,43000.0,631.0
+C01104,26,PUNE ,Gig Worker,73900.0,698.0
+C01105,32,Delhi,Salaried,56400.0,800.0
+C01106,28,Delhi,Salaried,53100.0,729.0
+C01107,30,Bengaluru,Salaried,39400.0,631.0
+C01108,56,Mumbai,Salaried,51800.0,797.0
+C01109,57,Pune,Salaried,79800.0,595.0
+C01110,22,MUMBAI ,Self-Employed,45500.0,709.0
+C01111,45,Jaipur,Salaried,59200.0,724.0
+C01112,30,Jaipur,Self-Employed,47600.0,628.0
+C01113,28,Bengaluru,Salaried,49300.0,739.0
+C01114,32,PUNE ,Self-Employed,101300.0,654.0
+C01115,28,Mumbai,Self-Employed,80100.0,739.0
+C01116,40,BENGALURU ,Salaried,48300.0,561.0
+C01117,59,Delhi,Salaried,51400.0,713.0
+C01118,43,Jaipur,Self-Employed,34000.0,661.0
+C01119,49,JAIPUR ,Self-Employed,43100.0,770.0
+C01120,40,Lucknow,Salaried,53600.0,687.0
+C01121,21,JAIPUR ,Salaried,68400.0,777.0
+C01122,24,Lucknow,Salaried,65300.0,726.0
+C01123,31,Mumbai,Self-Employed,28300.0,681.0
+C01124,30,Lucknow,Self-Employed,72400.0,745.0
+C01125,53,Bengaluru,Salaried,44800.0,746.0
+C01126,53,Mumbai,Self-Employed,29900.0,723.0
+C01127,54,Bengaluru,Self-Employed,85100.0,530.0
+C01128,45,Mumbai,Self-Employed,90100.0,621.0
+C01129,42,Mumbai,Salaried,52500.0,787.0
+C01130,46,Mumbai,Salaried,64100.0,602.0
+C01131,36,Delhi,Salaried,65900.0,752.0
+C01132,47,Bengaluru,Salaried,87400.0,739.0
+C01133,51,Jaipur,Salaried,64700.0,639.0
+C01134,50,Bengaluru,Salaried,,550.0
+C01135,44,Bengaluru,Salaried,115200.0,650.0
+C01136,23,Mumbai,Self-Employed,75300.0,835.0
+C01137,49,Bengaluru,Salaried,37100.0,630.0
+C01138,35,Delhi,Self-Employed,29300.0,634.0
+C01139,50,Jaipur,Salaried,58500.0,620.0
+C01140,42,Delhi,Salaried,41100.0,775.0
+C01141,55,Pune,Salaried,54100.0,673.0
+C01142,34,Pune,Self-Employed,65200.0,646.0
+C01143,57,Bengaluru,Self-Employed,36100.0,789.0
+C01144,53,Jaipur,Salaried,28200.0,731.0
+C01145,33,Mumbai,Self-Employed,55500.0,626.0
+C01146,39,Jaipur,Salaried,36700.0,604.0
+C01147,41,Pune,Salaried,49800.0,771.0
+C01148,50,Jaipur,Salaried,25500.0,691.0
+C01149,47,Pune,Salaried,41600.0,582.0
+C01150,54,Jaipur,Salaried,64300.0,565.0
+C01151,35,Lucknow,Gig Worker,61200.0,612.0
+C01152,40,Mumbai,Salaried,32700.0,603.0
+C01153,37,Jaipur,Salaried,27600.0,547.0
+C01154,56,Pune,Salaried,47000.0,613.0
+C01155,32,Bengaluru,Salaried,,626.0
+C01156,43,Lucknow,Salaried,56000.0,658.0
+C01157,25,Mumbai,Gig Worker,37000.0,809.0
+C01158,54,Bengaluru,Self-Employed,53300.0,671.0
+C01159,35,Delhi,Salaried,91700.0,678.0
+C01160,34,Mumbai,Self-Employed,51100.0,726.0
+C01161,43,Jaipur,Salaried,22400.0,673.0
+C01162,40,Mumbai,Salaried,51100.0,718.0
+C01163,54,Mumbai,Salaried,117000.0,710.0
+C01164,41,Mumbai,Salaried,26100.0,699.0
+C01165,41,Bengaluru,Salaried,47300.0,880.0
+C01166,25,Jaipur,Self-Employed,42100.0,754.0
+C01167,21,Lucknow,Salaried,48700.0,614.0
+C01168,36,Delhi,Gig Worker,50900.0,716.0
+C01169,59,Bengaluru,Self-Employed,77900.0,635.0
+C01170,56,Bengaluru,Self-Employed,48400.0,721.0
+C01171,45,Bengaluru,Self-Employed,82800.0,594.0
+C01172,45,Bengaluru,Self-Employed,44200.0,612.0
+C01173,36,Mumbai,Salaried,39800.0,714.0
+C01174,27,Bengaluru,Salaried,34500.0,760.0
+C01175,21,Bengaluru,Salaried,20600.0,725.0
+C01176,34,Bengaluru,Gig Worker,,750.0
+C01177,33,Bengaluru,Salaried,117500.0,716.0
+C01178,28,Jaipur,Salaried,57300.0,702.0
+C01179,31,Pune,Self-Employed,63500.0,655.0
+C01180,21,Mumbai,Salaried,38700.0,747.0
+C01181,44,Jaipur,Self-Employed,41800.0,762.0
+C01182,57,JAIPUR ,Salaried,72600.0,686.0
+C01183,47,Delhi,Salaried,115100.0,682.0
+C01184,38,Bengaluru,Salaried,91100.0,801.0
+C01185,37,Mumbai,Salaried,67000.0,689.0
+C01186,32,Pune,Salaried,47400.0,695.0
+C01187,26,Mumbai,Salaried,51200.0,724.0
+C01188,44,Pune,Salaried,33200.0,683.0
+C01189,43,Mumbai,Self-Employed,24300.0,633.0
+C01190,21,Bengaluru,Gig Worker,28100.0,716.0
+C01191,37,Lucknow,Salaried,47700.0,687.0
+C01192,31,Mumbai,Salaried,40900.0,819.0
+C01193,27,Jaipur,Salaried,24100.0,745.0
+C01194,48,Lucknow,Self-Employed,45900.0,648.0
+C01195,41,Jaipur,Self-Employed,40400.0,741.0
+C01196,45,Delhi,Salaried,27500.0,712.0
+C01197,48,Jaipur,Salaried,,782.0
+C01198,59,Delhi,Gig Worker,40400.0,653.0
+C01199,52,Mumbai,Self-Employed,35300.0,703.0
+C01200,45,Jaipur,Salaried,70800.0,683.0
+C01201,55,PUNE ,Self-Employed,19800.0,694.0
+C01202,39,Bengaluru,Salaried,19100.0,628.0
+C01203,59,Mumbai,Salaried,46700.0,730.0
+C01204,50,Jaipur,Self-Employed,48700.0,719.0
+C01205,46,Pune,Salaried,55900.0,780.0
+C01206,56,Bengaluru,Salaried,36600.0,689.0
+C01207,41,LUCKNOW ,Gig Worker,30900.0,661.0
+C01208,49,Mumbai,Self-Employed,46500.0,745.0
+C01209,32,Delhi,Salaried,38200.0,634.0
+C01210,58,Pune,Self-Employed,93700.0,766.0
+C01211,45,Lucknow,Self-Employed,40300.0,766.0
+C01212,51,Mumbai,Salaried,,778.0
+C01213,38,Mumbai,Gig Worker,,716.0
+C01214,54,Delhi,Self-Employed,42700.0,656.0
+C01215,23,Jaipur,Salaried,59900.0,698.0
+C01216,25,Mumbai,Salaried,62400.0,717.0
+C01217,40,Bengaluru,Self-Employed,64800.0,651.0
+C01218,49,Lucknow,Gig Worker,53100.0,783.0
+C01219,52,Delhi,Salaried,50900.0,731.0
+C01220,38,Bengaluru,Salaried,48800.0,628.0
+C01221,46,Bengaluru,Self-Employed,36000.0,822.0
+C01222,42,Jaipur,Salaried,54000.0,697.0
+C01223,58,Mumbai,Salaried,116200.0,613.0
+C01224,46,Mumbai,Gig Worker,80400.0,632.0
+C01225,37,Delhi,Self-Employed,53500.0,794.0
+C01226,58,Pune,Gig Worker,68500.0,818.0
+C01227,25,Jaipur,Self-Employed,31500.0,761.0
+C01228,59,Delhi,Salaried,41500.0,782.0
+C01229,27,Mumbai,Gig Worker,71400.0,775.0
+C01230,32,Lucknow,Salaried,91100.0,729.0
+C01231,53,Delhi,Salaried,33000.0,713.0
+C01232,49,Mumbai,Gig Worker,37500.0,728.0
+C01233,58,Bengaluru,Self-Employed,124400.0,742.0
+C01234,50,Mumbai,Gig Worker,48700.0,638.0
+C01235,45,Mumbai,Salaried,105900.0,741.0
+C01236,34,Bengaluru,Gig Worker,51200.0,792.0
+C01237,21,DELHI ,Self-Employed,52100.0,676.0
+C01238,25,Bengaluru,Self-Employed,40600.0,668.0
+C01239,32,Pune,Gig Worker,71300.0,723.0
+C01240,22,Bengaluru,Salaried,85900.0,645.0
+C01241,40,Delhi,Self-Employed,29300.0,598.0
+C01242,51,Jaipur,Self-Employed,39800.0,770.0
+C01243,58,Delhi,Self-Employed,70400.0,658.0
+C01244,40,Pune,Gig Worker,44000.0,691.0
+C01245,55,Mumbai,Self-Employed,,647.0
+C01246,59,Jaipur,Salaried,73400.0,779.0
+C01247,54,Delhi,Salaried,76600.0,750.0
+C01248,39,Delhi,Gig Worker,38100.0,673.0
+C01249,33,Bengaluru,Gig Worker,51300.0,607.0
+C01250,59,DELHI ,Gig Worker,27100.0,666.0
+C01251,30,Mumbai,Salaried,31200.0,730.0
+C01252,37,Pune,Salaried,49300.0,703.0
+C01253,23,Jaipur,Self-Employed,47300.0,698.0
+C01254,51,Delhi,Self-Employed,30200.0,705.0
+C01255,46,Jaipur,Salaried,33800.0,743.0
+C01256,24,Jaipur,Self-Employed,28900.0,687.0
+C01257,29,Jaipur,Salaried,57200.0,722.0
+C01258,42,PUNE ,Salaried,19200.0,621.0
+C01259,42,Pune,Salaried,29600.0,869.0
+C01260,52,BENGALURU ,Salaried,20200.0,670.0
+C01261,31,Pune,Salaried,56300.0,704.0
+C01262,57,Lucknow,Gig Worker,20700.0,730.0
+C01263,38,Delhi,Self-Employed,47300.0,661.0
+C01264,53,Mumbai,Gig Worker,97500.0,691.0
+C01265,30,Delhi,Salaried,99000.0,690.0
+C01266,22,Lucknow,Salaried,20700.0,626.0
+C01267,23,Bengaluru,Salaried,53300.0,721.0
+C01268,35,Pune,Self-Employed,29900.0,575.0
+C01269,58,Jaipur,Salaried,27300.0,813.0
+C01270,22,Lucknow,Self-Employed,44300.0,746.0
+C01271,35,Delhi,Self-Employed,81000.0,735.0
+C01272,25,Jaipur,Gig Worker,61100.0,568.0
+C01273,57,Jaipur,Salaried,33800.0,635.0
+C01274,47,Delhi,Salaried,64000.0,787.0
+C01275,50,Pune,Salaried,17000.0,880.0
+C01276,48,Mumbai,Salaried,33200.0,774.0
+C01277,46,Pune,Self-Employed,32200.0,763.0
+C01278,51,Bengaluru,Salaried,48300.0,727.0
+C01279,21,Mumbai,Self-Employed,42600.0,631.0
+C01280,54,Delhi,Salaried,43800.0,760.0
+C01281,49,Delhi,Gig Worker,43100.0,613.0
+C01282,49,Delhi,Gig Worker,47100.0,605.0
+C01283,36,Bengaluru,Salaried,59500.0,601.0
+C01284,52,Mumbai,Self-Employed,49900.0,758.0
+C01285,35,Delhi,Salaried,41000.0,686.0
+C01286,22,Pune,Self-Employed,55900.0,697.0
+C01287,56,Pune,Gig Worker,67600.0,689.0
+C01288,30,Bengaluru,Self-Employed,36300.0,611.0
+C01289,24,Lucknow,Self-Employed,45400.0,643.0
+C01290,45,Mumbai,Salaried,78700.0,647.0
+C01291,30,Jaipur,Self-Employed,28400.0,592.0
+C01292,54,Delhi,Self-Employed,105000.0,655.0
+C01293,38,Pune,Salaried,25500.0,614.0
+C01294,21,Lucknow,Salaried,39900.0,730.0
+C01295,58,Jaipur,Self-Employed,,736.0
+C01296,41,BENGALURU ,Self-Employed,124800.0,599.0
+C01297,31,Bengaluru,Salaried,37200.0,669.0
+C01298,47,Mumbai,Gig Worker,37200.0,820.0
+C01299,41,Pune,Self-Employed,39500.0,621.0
+C01300,22,Pune,Salaried,48700.0,720.0
+C01301,50,LUCKNOW ,Salaried,40200.0,697.0
+C01302,36,BENGALURU ,Self-Employed,43900.0,767.0
+C01303,48,Delhi,Self-Employed,9500.0,711.0
+C01304,55,Bengaluru,Salaried,47800.0,660.0
+C01305,44,Delhi,Salaried,47000.0,695.0
+C01306,47,Mumbai,Self-Employed,74400.0,696.0
+C01307,30,Mumbai,Self-Employed,84000.0,684.0
+C01308,30,Pune,Self-Employed,42900.0,598.0
+C01309,37,Delhi,Salaried,67300.0,777.0
+C01310,54,Delhi,Self-Employed,28400.0,765.0
+C01311,41,Delhi,Salaried,65900.0,617.0
+C01312,34,Jaipur,Salaried,36000.0,669.0
+C01313,51,Pune,Self-Employed,27400.0,674.0
+C01314,54,Delhi,Self-Employed,42900.0,609.0
+C01315,56,DELHI ,Salaried,,559.0
+C01316,32,Bengaluru,Self-Employed,50600.0,643.0
+C01317,48,Mumbai,Salaried,91400.0,665.0
+C01318,44,BENGALURU ,Salaried,33300.0,589.0
+C01319,38,Mumbai,Salaried,74700.0,702.0
+C01320,36,Lucknow,Salaried,34800.0,771.0
+C01321,25,Mumbai,Self-Employed,51600.0,749.0
+C01322,31,Pune,Self-Employed,51400.0,681.0
+C01323,42,Delhi,Self-Employed,62800.0,561.0
+C01324,55,Lucknow,Salaried,52200.0,740.0
+C01325,54,Lucknow,Salaried,33400.0,700.0
+C01326,28,PUNE ,Salaried,69300.0,720.0
+C01327,47,Bengaluru,Self-Employed,101600.0,826.0
+C01328,24,Delhi,Salaried,35900.0,632.0
+C01329,47,Jaipur,Salaried,20400.0,489.0
+C01330,34,Pune,Self-Employed,58400.0,616.0
+C01331,38,Mumbai,Self-Employed,40200.0,724.0
+C01332,48,BENGALURU ,Salaried,44000.0,692.0
+C01333,37,Bengaluru,Salaried,59900.0,605.0
+C01334,52,JAIPUR ,Self-Employed,38000.0,591.0
+C01335,41,Pune,Salaried,41300.0,665.0
+C01336,59,Pune,Salaried,44600.0,603.0
+C01337,45,PUNE ,Gig Worker,90300.0,726.0
+C01338,32,Mumbai,Salaried,47300.0,661.0
+C01339,51,MUMBAI ,Salaried,26700.0,646.0
+C01340,36,Delhi,Salaried,27200.0,637.0
+C01341,41,Jaipur,Salaried,49600.0,708.0
+C01342,26,Mumbai,Salaried,28100.0,693.0
+C01343,25,Mumbai,Salaried,23100.0,704.0
+C01344,43,Mumbai,Salaried,62100.0,703.0
+C01345,28,Delhi,Salaried,63500.0,685.0
+C01346,59,Bengaluru,Gig Worker,39500.0,618.0
+C01347,54,Mumbai,Gig Worker,53200.0,639.0
+C01348,48,Delhi,Salaried,50700.0,662.0
+C01349,49,Pune,Salaried,61200.0,835.0
+C01350,44,Mumbai,Self-Employed,61200.0,596.0
+C01351,23,Mumbai,Gig Worker,14400.0,661.0
+C01352,36,Mumbai,Self-Employed,41800.0,697.0
+C01353,40,Jaipur,Salaried,58900.0,669.0
+C01354,56,Mumbai,Salaried,38800.0,765.0
+C01355,29,Pune,Salaried,47400.0,668.0
+C01356,40,Lucknow,Self-Employed,65400.0,674.0
+C01357,34,Pune,Salaried,48400.0,747.0
+C01358,26,Mumbai,Salaried,91900.0,817.0
+C01359,25,Pune,Salaried,77400.0,789.0
+C01360,35,Bengaluru,Salaried,44200.0,680.0
+C01361,24,Mumbai,Self-Employed,42700.0,687.0
+C01362,23,Bengaluru,Salaried,12900.0,693.0
+C01363,34,Mumbai,Self-Employed,40300.0,700.0
+C01364,28,Delhi,Self-Employed,25400.0,631.0
+C01365,42,Mumbai,Self-Employed,51500.0,756.0
+C01366,21,Delhi,Salaried,50000.0,704.0
+C01367,32,Mumbai,Self-Employed,63800.0,687.0
+C01368,38,Bengaluru,Self-Employed,87400.0,601.0
+C01369,58,Lucknow,Salaried,46100.0,694.0
+C01370,45,Delhi,Salaried,130100.0,557.0
+C01371,55,Bengaluru,Self-Employed,51800.0,649.0
+C01372,34,Bengaluru,Salaried,25900.0,651.0
+C01373,38,Delhi,Salaried,36200.0,710.0
+C01374,37,Mumbai,Salaried,39400.0,822.0
+C01375,55,DELHI ,Salaried,60900.0,730.0
+C01376,58,Delhi,Salaried,30400.0,791.0
+C01377,58,Mumbai,Self-Employed,40800.0,735.0
+C01378,50,Mumbai,Salaried,43400.0,769.0
+C01379,40,Bengaluru,Self-Employed,38100.0,820.0
+C01380,42,Delhi,Salaried,67200.0,639.0
+C01381,59,DELHI ,Salaried,62200.0,634.0
+C01382,32,Delhi,Salaried,78800.0,737.0
+C01383,34,Bengaluru,Self-Employed,40200.0,690.0
+C01384,55,Mumbai,Gig Worker,80100.0,705.0
+C01385,36,Bengaluru,Salaried,25200.0,673.0
+C01386,30,Mumbai,Salaried,25000.0,648.0
+C01387,42,Delhi,Salaried,27000.0,803.0
+C01388,33,Lucknow,Salaried,46800.0,613.0
+C01389,55,Delhi,Self-Employed,80100.0,738.0
+C01390,56,Delhi,Salaried,35600.0,727.0
+C01391,32,Delhi,Gig Worker,,579.0
+C01392,41,Lucknow,Salaried,42300.0,632.0
+C01393,59,Bengaluru,Salaried,60300.0,644.0
+C01394,49,Bengaluru,Self-Employed,37600.0,730.0
+C01395,29,Lucknow,Salaried,36700.0,664.0
+C01396,44,Delhi,Self-Employed,25500.0,684.0
+C01397,45,Lucknow,Salaried,36100.0,588.0
+C01398,46,Delhi,Self-Employed,79200.0,853.0
+C01399,21,Bengaluru,Salaried,48600.0,695.0
+C01400,32,Mumbai,Salaried,33400.0,725.0
+C01401,54,Mumbai,Self-Employed,81300.0,652.0
+C01402,30,Lucknow,Salaried,35800.0,644.0
+C01403,32,Delhi,Salaried,88300.0,824.0
+C01404,33,Lucknow,Self-Employed,87700.0,556.0
+C01405,27,Mumbai,Salaried,47800.0,710.0
+C01406,27,Pune,Gig Worker,23800.0,605.0
+C01407,34,Lucknow,Self-Employed,130600.0,662.0
+C01408,55,Delhi,Self-Employed,55500.0,645.0
+C01409,21,Lucknow,Salaried,40300.0,621.0
+C01410,32,Bengaluru,Salaried,71700.0,692.0
+C01411,23,Pune,Gig Worker,64000.0,510.0
+C01412,42,Delhi,Salaried,,668.0
+C01413,30,Bengaluru,Salaried,34600.0,684.0
+C01414,51,Pune,Salaried,53800.0,595.0
+C01415,43,BENGALURU ,Salaried,27300.0,796.0
+C01416,51,Delhi,Salaried,62900.0,648.0
+C01417,45,Mumbai,Self-Employed,46200.0,673.0
+C01418,38,Jaipur,Self-Employed,52900.0,649.0
+C01419,54,Delhi,Self-Employed,43700.0,684.0
+C01420,39,Pune,Salaried,41600.0,782.0
+C01421,58,Lucknow,Salaried,,863.0
+C01422,59,Delhi,Salaried,66500.0,742.0
+C01423,43,Delhi,Self-Employed,91200.0,766.0
+C01424,47,Pune,Salaried,36300.0,810.0
+C01425,30,DELHI ,Salaried,59800.0,707.0
+C01426,52,Bengaluru,Salaried,56600.0,800.0
+C01427,47,Pune,Self-Employed,46800.0,745.0
+C01428,56,Bengaluru,Self-Employed,,700.0
+C01429,31,MUMBAI ,Gig Worker,26000.0,715.0
+C01430,51,Pune,Salaried,32800.0,563.0
+C01431,39,Bengaluru,Gig Worker,17800.0,710.0
+C01432,28,Delhi,Salaried,87900.0,582.0
+C01433,27,Bengaluru,Salaried,55000.0,576.0
+C01434,42,Jaipur,Salaried,46000.0,704.0
+C01435,33,Pune,Salaried,17400.0,612.0
+C01436,24,Bengaluru,Salaried,20500.0,690.0
+C01437,37,Mumbai,Salaried,46600.0,700.0
+C01438,46,Delhi,Salaried,113200.0,703.0
+C01439,33,Mumbai,Self-Employed,34100.0,627.0
+C01440,58,Delhi,Self-Employed,68800.0,753.0
+C01441,51,LUCKNOW ,Self-Employed,37600.0,684.0
+C01442,40,Mumbai,Salaried,47800.0,721.0
+C01443,57,Jaipur,Salaried,80500.0,606.0
+C01444,37,Delhi,Self-Employed,39900.0,678.0
+C01445,26,Mumbai,Salaried,34200.0,767.0
+C01446,22,Mumbai,Salaried,88300.0,758.0
+C01447,57,Mumbai,Salaried,,634.0
+C01448,58,Jaipur,Self-Employed,76200.0,652.0
+C01449,49,Lucknow,Salaried,34300.0,621.0
+C01450,25,Jaipur,Self-Employed,87800.0,644.0
+C01451,32,Delhi,Salaried,52700.0,592.0
+C01452,22,PUNE ,Salaried,56700.0,680.0
+C01453,22,Delhi,Salaried,,734.0
+C01454,30,Lucknow,Salaried,37100.0,635.0
+C01455,43,Bengaluru,Salaried,46600.0,684.0
+C01456,23,MUMBAI ,Self-Employed,38200.0,675.0
+C01457,59,Delhi,Salaried,71800.0,764.0
+C01458,38,Delhi,Salaried,42600.0,647.0
+C01459,31,Mumbai,Self-Employed,23800.0,650.0
+C01460,41,Lucknow,Salaried,21900.0,631.0
+C01461,51,Jaipur,Salaried,21400.0,610.0
+C01462,33,Lucknow,Salaried,61600.0,727.0
+C01463,22,Delhi,Salaried,27800.0,681.0
+C01464,22,Bengaluru,Salaried,53400.0,694.0
+C01465,54,Mumbai,Self-Employed,49600.0,779.0
+C01466,25,Bengaluru,Salaried,45300.0,783.0
+C01467,45,Mumbai,Self-Employed,56800.0,575.0
+C01468,35,Mumbai,Salaried,50100.0,735.0
+C01469,51,Bengaluru,Self-Employed,13800.0,706.0
+C01470,23,Delhi,Self-Employed,40300.0,658.0
+C01471,56,Bengaluru,Salaried,56500.0,713.0
+C01472,48,PUNE ,Salaried,97600.0,569.0
+C01473,38,Delhi,Salaried,99600.0,792.0
+C01474,29,Lucknow,Gig Worker,25300.0,726.0
+C01475,59,Bengaluru,Gig Worker,39800.0,629.0
+C01476,32,Jaipur,Salaried,23000.0,649.0
+C01477,40,Pune,Self-Employed,92400.0,571.0
+C01478,36,Pune,Salaried,73600.0,668.0
+C01479,29,Pune,Salaried,54600.0,656.0
+C01480,37,Jaipur,Self-Employed,50200.0,597.0
+C01481,26,Bengaluru,Salaried,86800.0,744.0
+C01482,21,Mumbai,Salaried,80400.0,779.0
+C01483,32,Delhi,Self-Employed,78500.0,688.0
+C01484,25,Bengaluru,Salaried,57300.0,669.0
+C01485,37,DELHI ,Self-Employed,39800.0,720.0
+C01486,54,Mumbai,Salaried,65900.0,689.0
+C01487,27,Delhi,Salaried,,614.0
+C01488,21,Bengaluru,Salaried,42800.0,644.0
+C01489,25,Delhi,Gig Worker,39800.0,669.0
+C01490,40,Bengaluru,Salaried,77700.0,707.0
+C01491,31,Jaipur,Salaried,98600.0,691.0
+C01492,40,Jaipur,Self-Employed,33300.0,705.0
+C01493,22,Mumbai,Gig Worker,41400.0,583.0
+C01494,33,Bengaluru,Gig Worker,54600.0,737.0
+C01495,36,Bengaluru,Salaried,58000.0,690.0
+C01496,37,Bengaluru,Salaried,36900.0,869.0
+C01497,42,Pune,Salaried,,663.0
+C01498,51,Delhi,Self-Employed,56400.0,713.0
+C01499,39,Lucknow,Self-Employed,59200.0,880.0
+C01500,53,Delhi,Self-Employed,102900.0,704.0
+C01501,41,Jaipur,Salaried,38100.0,685.0
+C01502,31,Bengaluru,Salaried,44800.0,621.0
+C01503,29,Mumbai,Salaried,,797.0
+C01504,33,Pune,Salaried,43200.0,609.0
+C01505,44,Delhi,Salaried,23900.0,720.0
+C01506,30,Pune,Salaried,65300.0,657.0
+C01507,56,Bengaluru,Self-Employed,56300.0,677.0
+C01508,39,Delhi,Self-Employed,41200.0,590.0
+C01509,54,Delhi,Self-Employed,44600.0,784.0
+C01510,47,Pune,Self-Employed,65700.0,671.0
+C01511,34,Mumbai,Self-Employed,28000.0,605.0
+C01512,29,Jaipur,Self-Employed,51100.0,778.0
+C01513,50,Pune,Salaried,63900.0,655.0
+C01514,33,Pune,Self-Employed,20900.0,713.0
+C01515,30,Mumbai,Salaried,63500.0,749.0
+C01516,57,Pune,Salaried,22000.0,723.0
+C01517,39,Lucknow,Salaried,44200.0,536.0
+C01518,22,Delhi,Self-Employed,27600.0,739.0
+C01519,40,Mumbai,Self-Employed,88800.0,683.0
+C01520,38,Mumbai,Gig Worker,27700.0,667.0
+C01521,54,Mumbai,Gig Worker,22200.0,682.0
+C01522,48,Pune,Gig Worker,49500.0,577.0
+C01523,28,Bengaluru,Salaried,38700.0,703.0
+C01524,26,Bengaluru,Gig Worker,23700.0,594.0
+C01525,44,Mumbai,Self-Employed,59100.0,670.0
+C01526,22,Delhi,Gig Worker,19000.0,701.0
+C01527,33,Mumbai,Salaried,29300.0,765.0
+C01528,26,Jaipur,Salaried,36000.0,633.0
+C01529,21,Bengaluru,Gig Worker,66900.0,792.0
+C01530,56,Mumbai,Salaried,83500.0,756.0
+C01531,24,Jaipur,Salaried,76600.0,660.0
+C01532,21,Delhi,Salaried,43500.0,612.0
+C01533,57,Mumbai,Salaried,15600.0,589.0
+C01534,28,Mumbai,Salaried,55600.0,709.0
+C01535,52,Lucknow,Gig Worker,90400.0,638.0
+C01536,22,Pune,Gig Worker,81200.0,774.0
+C01537,26,Bengaluru,Gig Worker,57400.0,642.0
+C01538,25,Delhi,Salaried,27300.0,627.0
+C01539,48,Delhi,Salaried,36800.0,706.0
+C01540,45,Bengaluru,Salaried,111300.0,642.0
+C01541,39,Mumbai,Salaried,24600.0,691.0
+C01542,30,Lucknow,Salaried,27800.0,759.0
+C01543,24,Pune,Self-Employed,71300.0,698.0
+C01544,43,Bengaluru,Gig Worker,38400.0,698.0
+C01545,29,Pune,Salaried,27400.0,704.0
+C01546,44,Lucknow,Salaried,92700.0,571.0
+C01547,47,BENGALURU ,Salaried,57400.0,717.0
+C01548,54,Pune,Salaried,39300.0,701.0
+C01549,40,Lucknow,Salaried,27800.0,753.0
+C01550,21,Mumbai,Salaried,117200.0,732.0
+C01551,31,Jaipur,Salaried,,676.0
+C01552,54,Delhi,Salaried,87400.0,762.0
+C01553,41,PUNE ,Self-Employed,69700.0,670.0
+C01554,45,Jaipur,Salaried,36900.0,707.0
+C01555,38,Bengaluru,Salaried,37000.0,668.0
+C01556,27,BENGALURU ,Salaried,89400.0,722.0
+C01557,55,Bengaluru,Salaried,90100.0,664.0
+C01558,51,DELHI ,Salaried,20000.0,805.0
+C01559,59,Delhi,Self-Employed,59700.0,831.0
+C01560,54,Mumbai,Gig Worker,44200.0,751.0
+C01561,32,Bengaluru,Self-Employed,29300.0,798.0
+C01562,30,Bengaluru,Salaried,52500.0,582.0
+C01563,30,MUMBAI ,Salaried,25400.0,591.0
+C01564,56,Jaipur,Salaried,37800.0,667.0
+C01565,42,Mumbai,Salaried,32600.0,693.0
+C01566,38,Bengaluru,Gig Worker,37200.0,676.0
+C01567,58,Mumbai,Salaried,45200.0,575.0
+C01568,44,Delhi,Salaried,29500.0,771.0
+C01569,56,Pune,Salaried,94600.0,841.0
+C01570,59,Bengaluru,Salaried,58200.0,780.0
+C01571,24,Delhi,Gig Worker,104600.0,766.0
+C01572,35,Lucknow,Salaried,43400.0,706.0
+C01573,49,Jaipur,Salaried,36400.0,631.0
+C01574,52,Pune,Salaried,102900.0,695.0
+C01575,26,Jaipur,Self-Employed,35900.0,837.0
+C01576,33,Lucknow,Salaried,43000.0,665.0
+C01577,42,Mumbai,Self-Employed,64500.0,658.0
+C01578,52,Bengaluru,Salaried,26700.0,768.0
+C01579,25,Bengaluru,Salaried,64200.0,772.0
+C01580,44,Mumbai,Self-Employed,60600.0,631.0
+C01581,32,Mumbai,Salaried,82600.0,672.0
+C01582,29,Delhi,Salaried,69600.0,655.0
+C01583,41,PUNE ,Salaried,83700.0,695.0
+C01584,37,Jaipur,Salaried,,767.0
+C01585,45,Pune,Salaried,31600.0,634.0
+C01586,33,Mumbai,Self-Employed,120500.0,766.0
+C01587,53,Delhi,Salaried,23500.0,697.0
+C01588,24,Bengaluru,Salaried,24500.0,853.0
+C01589,54,Bengaluru,Salaried,60100.0,712.0
+C01590,22,Lucknow,Self-Employed,96900.0,683.0
+C01591,49,Jaipur,Salaried,50800.0,730.0
+C01592,34,Lucknow,Salaried,73100.0,666.0
+C01593,35,JAIPUR ,Self-Employed,19000.0,564.0
+C01594,21,Lucknow,Self-Employed,37200.0,673.0
+C01595,48,Bengaluru,Gig Worker,20100.0,672.0
+C01596,27,Delhi,Salaried,66200.0,579.0
+C01597,46,Delhi,Salaried,23200.0,685.0
+C01598,49,Mumbai,Salaried,26200.0,545.0
+C01599,53,Mumbai,Self-Employed,58800.0,666.0
+C01600,48,Delhi,Salaried,75200.0,707.0
+C01601,32,Lucknow,Salaried,43400.0,697.0
+C01602,49,Delhi,Salaried,60300.0,661.0
+C01603,53,Lucknow,Self-Employed,59400.0,684.0
+C01604,33,Pune,Self-Employed,42300.0,635.0
+C01605,25,Pune,Salaried,28500.0,691.0
+C01606,55,Pune,Gig Worker,60100.0,694.0
+C01607,26,Mumbai,Gig Worker,61400.0,627.0
+C01608,44,PUNE ,Salaried,69700.0,709.0
+C01609,30,Delhi,Salaried,53700.0,708.0
+C01610,25,Lucknow,Self-Employed,27600.0,678.0
+C01611,51,Mumbai,Salaried,63600.0,859.0
+C01612,26,Mumbai,Salaried,46600.0,680.0
+C01613,47,Pune,Salaried,37500.0,670.0
+C01614,48,Pune,Gig Worker,40800.0,660.0
+C01615,23,Bengaluru,Salaried,34200.0,622.0
+C01616,27,Bengaluru,Self-Employed,69600.0,738.0
+C01617,51,Delhi,Salaried,24600.0,642.0
+C01618,40,Pune,Salaried,29800.0,650.0
+C01619,25,Mumbai,Self-Employed,40200.0,652.0
+C01620,59,Mumbai,Salaried,96400.0,621.0
+C01621,31,Delhi,Salaried,74900.0,567.0
+C01622,21,Mumbai,Salaried,22300.0,658.0
+C01623,57,Mumbai,Self-Employed,85700.0,751.0
+C01624,21,BENGALURU ,Salaried,85600.0,704.0
+C01625,42,Delhi,Salaried,27500.0,799.0
+C01626,59,Delhi,Salaried,15000.0,743.0
+C01627,43,Bengaluru,Salaried,45100.0,727.0
+C01628,43,Delhi,Salaried,,822.0
+C01629,36,PUNE ,Salaried,95400.0,683.0
+C01630,25,Lucknow,Salaried,31500.0,694.0
+C01631,43,Mumbai,Salaried,102600.0,689.0
+C01632,55,Lucknow,Self-Employed,17100.0,798.0
+C01633,24,Delhi,Self-Employed,39500.0,690.0
+C01634,55,Delhi,Salaried,38600.0,645.0
+C01635,37,Pune,Salaried,78300.0,731.0
+C01636,41,Pune,Salaried,83600.0,633.0
+C01637,27,Jaipur,Gig Worker,71600.0,727.0
+C01638,45,Delhi,Salaried,25400.0,719.0
+C01639,28,Pune,Salaried,68700.0,677.0
+C01640,31,Mumbai,Salaried,58600.0,730.0
+C01641,49,Mumbai,Salaried,22000.0,586.0
+C01642,22,Delhi,Salaried,18400.0,701.0
+C01643,38,LUCKNOW ,Salaried,74400.0,658.0
+C01644,44,Delhi,Self-Employed,43000.0,880.0
+C01645,26,Jaipur,Self-Employed,26200.0,701.0
+C01646,32,Bengaluru,Self-Employed,42500.0,648.0
+C01647,34,Pune,Self-Employed,54900.0,594.0
+C01648,46,Pune,Salaried,44900.0,781.0
+C01649,59,JAIPUR ,Gig Worker,23200.0,665.0
+C01650,53,Delhi,Self-Employed,108900.0,635.0
+C01651,28,Delhi,Self-Employed,73300.0,714.0
+C01652,21,Bengaluru,Self-Employed,40100.0,735.0
+C01653,23,Mumbai,Salaried,40800.0,734.0
+C01654,44,Delhi,Salaried,54800.0,691.0
+C01655,27,Delhi,Salaried,28000.0,701.0
+C01656,30,Mumbai,Salaried,53900.0,706.0
+C01657,54,Delhi,Salaried,25600.0,714.0
+C01658,55,Delhi,Salaried,45200.0,720.0
+C01659,53,LUCKNOW ,Salaried,27600.0,767.0
+C01660,30,Mumbai,Gig Worker,28200.0,694.0
+C01661,45,Lucknow,Self-Employed,97800.0,633.0
+C01662,44,Lucknow,Salaried,47900.0,680.0
+C01663,28,Delhi,Salaried,51200.0,743.0
+C01664,42,Pune,Salaried,18900.0,565.0
+C01665,41,Bengaluru,Gig Worker,35600.0,565.0
+C01666,36,Pune,Self-Employed,57400.0,754.0
+C01667,50,Delhi,Self-Employed,50900.0,796.0
+C01668,47,Delhi,Salaried,17700.0,601.0
+C01669,41,Delhi,Salaried,51200.0,697.0
+C01670,49,Bengaluru,Self-Employed,55000.0,662.0
+C01671,50,Lucknow,Gig Worker,83100.0,672.0
+C01672,43,Pune,Salaried,34700.0,711.0
+C01673,31,Pune,Salaried,17000.0,599.0
+C01674,50,Lucknow,Salaried,29800.0,612.0
+C01675,48,Pune,Salaried,28500.0,669.0
+C01676,59,Delhi,Gig Worker,65000.0,680.0
+C01677,26,Jaipur,Self-Employed,13700.0,611.0
+C01678,37,Mumbai,Salaried,38100.0,745.0
+C01679,57,DELHI ,Salaried,88600.0,661.0
+C01680,41,Bengaluru,Salaried,46800.0,660.0
+C01681,57,Lucknow,Salaried,69800.0,710.0
+C01682,21,Mumbai,Salaried,22300.0,681.0
+C01683,22,Bengaluru,Self-Employed,22700.0,749.0
+C01684,52,Delhi,Self-Employed,89000.0,625.0
+C01685,34,Delhi,Salaried,48800.0,592.0
+C01686,41,Delhi,Self-Employed,48800.0,668.0
+C01687,37,Pune,Self-Employed,28200.0,694.0
+C01688,36,Jaipur,Salaried,48800.0,603.0
+C01689,57,Delhi,Self-Employed,27800.0,593.0
+C01690,24,Mumbai,Self-Employed,79500.0,703.0
+C01691,51,Delhi,Self-Employed,159100.0,637.0
+C01692,55,Delhi,Salaried,58000.0,588.0
+C01693,46,Bengaluru,Salaried,35000.0,758.0
+C01694,36,Pune,Salaried,14900.0,646.0
+C01695,27,Pune,Salaried,21900.0,770.0
+C01696,47,Mumbai,Salaried,93900.0,692.0
+C01697,39,Bengaluru,Self-Employed,29300.0,711.0
+C01698,26,Delhi,Salaried,39500.0,675.0
+C01699,35,Delhi,Salaried,62600.0,504.0
+C01700,58,Lucknow,Gig Worker,90900.0,610.0
+C01701,31,PUNE ,Salaried,42600.0,681.0
+C01702,27,Lucknow,Salaried,38900.0,716.0
+C01703,47,Lucknow,Salaried,48200.0,565.0
+C01704,28,Pune,Salaried,35200.0,686.0
+C01705,56,Lucknow,Salaried,36000.0,611.0
+C01706,54,Mumbai,Self-Employed,56100.0,706.0
+C01707,59,Delhi,Salaried,50700.0,689.0
+C01708,56,Delhi,Salaried,121700.0,742.0
+C01709,30,Delhi,Salaried,56800.0,765.0
+C01710,29,Delhi,Self-Employed,78300.0,722.0
+C01711,34,Mumbai,Salaried,28800.0,750.0
+C01712,39,Pune,Self-Employed,59100.0,665.0
+C01713,55,Jaipur,Salaried,33700.0,880.0
+C01714,49,BENGALURU ,Salaried,55700.0,605.0
+C01715,46,Delhi,Salaried,63600.0,653.0
+C01716,55,Pune,Salaried,47700.0,753.0
+C01717,46,Mumbai,Salaried,137800.0,743.0
+C01718,35,Delhi,Self-Employed,88700.0,724.0
+C01719,37,Mumbai,Salaried,79200.0,737.0
+C01720,41,Mumbai,Salaried,65800.0,544.0
+C01721,24,Mumbai,Salaried,103100.0,801.0
+C01722,49,Jaipur,Salaried,24400.0,676.0
+C01723,46,Pune,Salaried,86400.0,777.0
+C01724,49,Pune,Salaried,29800.0,548.0
+C01725,41,Delhi,Salaried,36200.0,708.0
+C01726,51,Jaipur,Salaried,60000.0,651.0
+C01727,58,Pune,Salaried,81200.0,730.0
+C01728,43,Delhi,Salaried,27700.0,712.0
+C01729,38,Pune,Salaried,37000.0,716.0
+C01730,25,Bengaluru,Salaried,48700.0,616.0
+C01731,51,MUMBAI ,Gig Worker,42900.0,686.0
+C01732,56,Delhi,Salaried,68500.0,677.0
+C01733,48,Bengaluru,Self-Employed,218900.0,725.0
+C01734,54,Delhi,Salaried,56300.0,759.0
+C01735,54,Delhi,Salaried,33500.0,701.0
+C01736,52,Delhi,Salaried,26000.0,601.0
+C01737,40,Lucknow,Salaried,40300.0,698.0
+C01738,24,Mumbai,Self-Employed,30500.0,873.0
+C01739,21,Mumbai,Self-Employed,57500.0,805.0
+C01740,28,Mumbai,Salaried,57100.0,482.0
+C01741,37,Lucknow,Self-Employed,37900.0,694.0
+C01742,50,Bengaluru,Salaried,113900.0,755.0
+C01743,38,Lucknow,Salaried,33500.0,677.0
+C01744,21,Mumbai,Self-Employed,44200.0,658.0
+C01745,29,Delhi,Salaried,62200.0,671.0
+C01746,59,Bengaluru,Salaried,69700.0,729.0
+C01747,59,MUMBAI ,Gig Worker,82900.0,610.0
+C01748,35,Jaipur,Gig Worker,56500.0,773.0
+C01749,52,Jaipur,Self-Employed,74800.0,686.0
+C01750,49,Bengaluru,Salaried,34600.0,625.0
+C01751,57,Lucknow,Self-Employed,70500.0,769.0
+C01752,55,Bengaluru,Salaried,70100.0,582.0
+C01753,45,Mumbai,Salaried,92100.0,651.0
+C01754,36,Bengaluru,Salaried,22000.0,650.0
+C01755,45,DELHI ,Gig Worker,31000.0,840.0
+C01756,33,Jaipur,Gig Worker,67500.0,642.0
+C01757,34,Delhi,Self-Employed,14100.0,539.0
+C01758,44,Mumbai,Salaried,58200.0,649.0
+C01759,43,Bengaluru,Salaried,75100.0,722.0
+C01760,43,Delhi,Salaried,36000.0,745.0
+C01761,36,Delhi,Gig Worker,38400.0,849.0
+C01762,36,Pune,Salaried,28800.0,788.0
+C01763,21,Delhi,Salaried,36900.0,703.0
+C01764,44,Bengaluru,Self-Employed,37400.0,628.0
+C01765,43,Mumbai,Salaried,34300.0,804.0
+C01766,57,Mumbai,Self-Employed,33500.0,664.0
+C01767,40,Delhi,Salaried,41300.0,644.0
+C01768,39,PUNE ,Self-Employed,41100.0,661.0
+C01769,23,Lucknow,Salaried,108400.0,602.0
+C01770,28,Delhi,Salaried,39100.0,657.0
+C01771,34,LUCKNOW ,Salaried,54400.0,674.0
+C01772,35,Bengaluru,Salaried,36000.0,741.0
+C01773,35,Pune,Salaried,35800.0,663.0
+C01774,36,Pune,Salaried,21700.0,601.0
+C01775,50,Pune,Salaried,23000.0,578.0
+C01776,26,Jaipur,Self-Employed,27100.0,705.0
+C01777,33,BENGALURU ,Salaried,50600.0,695.0
+C01778,27,Bengaluru,Self-Employed,75700.0,651.0
+C01779,33,Mumbai,Self-Employed,20900.0,657.0
+C01780,47,DELHI ,Salaried,36400.0,717.0
+C01781,22,Pune,Self-Employed,25200.0,787.0
+C01782,34,Delhi,Salaried,41400.0,635.0
+C01783,21,Mumbai,Salaried,75700.0,696.0
+C01784,58,Delhi,Salaried,38100.0,757.0
+C01785,49,Delhi,Self-Employed,45600.0,636.0
+C01786,30,Bengaluru,Salaried,89800.0,689.0
+C01787,28,Bengaluru,Salaried,57300.0,687.0
+C01788,24,Mumbai,Gig Worker,33100.0,598.0
+C01789,39,Delhi,Salaried,50100.0,702.0
+C01790,50,Mumbai,Gig Worker,32100.0,692.0
+C01791,43,Mumbai,Self-Employed,56300.0,729.0
+C01792,55,Pune,Gig Worker,58800.0,607.0
+C01793,34,Bengaluru,Gig Worker,25200.0,691.0
+C01794,31,Bengaluru,Gig Worker,50500.0,787.0
+C01795,39,Bengaluru,Salaried,44200.0,835.0
+C01796,28,Lucknow,Self-Employed,59600.0,780.0
+C01797,59,Pune,Self-Employed,67800.0,608.0
+C01798,28,Bengaluru,Self-Employed,57800.0,722.0
+C01799,39,Bengaluru,Salaried,40700.0,656.0
+C01800,41,Delhi,Gig Worker,71000.0,710.0
+C01801,23,Lucknow,Salaried,31500.0,636.0
+C01802,39,Mumbai,Salaried,25700.0,570.0
+C01803,38,Mumbai,Salaried,11100.0,666.0
+C01804,31,Lucknow,Salaried,45200.0,741.0
+C01805,25,Pune,Self-Employed,32200.0,710.0
+C01806,22,Delhi,Salaried,55800.0,718.0
+C01807,21,Delhi,Self-Employed,19200.0,705.0
+C01808,39,Delhi,Self-Employed,34800.0,718.0
+C01809,24,Bengaluru,Salaried,57600.0,727.0
+C01810,58,DELHI ,Self-Employed,29300.0,671.0
+C01811,30,Lucknow,Salaried,56100.0,696.0
+C01812,46,Lucknow,Self-Employed,36300.0,812.0
+C01813,47,Bengaluru,Gig Worker,45900.0,700.0
+C01814,40,Bengaluru,Salaried,61000.0,693.0
+C01815,55,Mumbai,Self-Employed,71600.0,697.0
+C01816,25,Delhi,Salaried,48600.0,675.0
+C01817,30,Pune,Salaried,32300.0,660.0
+C01818,30,Delhi,Self-Employed,37900.0,705.0
+C01819,26,Delhi,Salaried,62100.0,655.0
+C01820,32,Mumbai,Self-Employed,29400.0,680.0
+C01821,33,Delhi,Salaried,43000.0,635.0
+C01822,50,Mumbai,Salaried,39200.0,698.0
+C01823,32,PUNE ,Self-Employed,44500.0,731.0
+C01824,55,Jaipur,Salaried,29600.0,675.0
+C01825,51,Bengaluru,Salaried,20300.0,549.0
+C01826,56,Jaipur,Salaried,58900.0,731.0
+C01827,25,Mumbai,Self-Employed,72000.0,698.0
+C01828,59,Jaipur,Salaried,20800.0,620.0
+C01829,44,Bengaluru,Salaried,55100.0,744.0
+C01830,59,Mumbai,Salaried,75900.0,592.0
+C01831,34,Lucknow,Salaried,61000.0,763.0
+C01832,58,Mumbai,Gig Worker,38700.0,686.0
+C01833,43,Delhi,Salaried,30500.0,531.0
+C01834,23,MUMBAI ,Salaried,48400.0,702.0
+C01835,36,Mumbai,Self-Employed,52100.0,662.0
+C01836,26,Mumbai,Salaried,48700.0,651.0
+C01837,57,Bengaluru,Salaried,43000.0,638.0
+C01838,32,Jaipur,Salaried,28600.0,681.0
+C01839,29,Mumbai,Salaried,56400.0,656.0
+C01840,42,Bengaluru,Self-Employed,57600.0,560.0
+C01841,37,Mumbai,Gig Worker,51000.0,779.0
+C01842,24,Jaipur,Gig Worker,49000.0,673.0
+C01843,52,Delhi,Gig Worker,,639.0
+C01844,53,Delhi,Salaried,35200.0,611.0
+C01845,49,Bengaluru,Salaried,83000.0,744.0
+C01846,45,Pune,Self-Employed,33500.0,599.0
+C01847,36,Jaipur,Gig Worker,76800.0,699.0
+C01848,42,Bengaluru,Self-Employed,81200.0,649.0
+C01849,41,Pune,Salaried,40900.0,653.0
+C01850,27,Mumbai,Self-Employed,98500.0,613.0
+C01851,24,Delhi,Self-Employed,57600.0,647.0
+C01852,30,DELHI ,Gig Worker,31400.0,691.0
+C01853,38,Delhi,Self-Employed,39400.0,706.0
+C01854,27,Mumbai,Salaried,77600.0,635.0
+C01855,25,Bengaluru,Salaried,70600.0,684.0
+C01856,54,Mumbai,Salaried,29000.0,752.0
+C01857,35,Bengaluru,Salaried,43800.0,574.0
+C01858,43,Bengaluru,Gig Worker,51100.0,690.0
+C01859,41,PUNE ,Salaried,37100.0,623.0
+C01860,49,Pune,Salaried,134700.0,616.0
+C01861,49,Mumbai,Salaried,51800.0,708.0
+C01862,32,Mumbai,Self-Employed,45400.0,652.0
+C01863,54,Bengaluru,Salaried,79700.0,605.0
+C01864,35,Bengaluru,Salaried,39600.0,783.0
+C01865,53,Mumbai,Self-Employed,73400.0,754.0
+C01866,36,Mumbai,Salaried,22000.0,555.0
+C01867,25,PUNE ,Salaried,38000.0,587.0
+C01868,50,Pune,Salaried,74800.0,732.0
+C01869,22,Delhi,Salaried,94500.0,670.0
+C01870,51,BENGALURU ,Self-Employed,32900.0,795.0
+C01871,22,Lucknow,Gig Worker,31200.0,733.0
+C01872,29,Delhi,Salaried,60200.0,711.0
+C01873,44,Jaipur,Gig Worker,35200.0,618.0
+C01874,57,Delhi,Self-Employed,41300.0,724.0
+C01875,36,Bengaluru,Salaried,,601.0
+C01876,25,Mumbai,Salaried,36500.0,781.0
+C01877,30,Delhi,Salaried,19300.0,720.0
+C01878,55,Lucknow,Gig Worker,26000.0,632.0
+C01879,49,BENGALURU ,Salaried,46800.0,746.0
+C01880,24,Lucknow,Salaried,20200.0,847.0
+C01881,36,Mumbai,Self-Employed,40800.0,675.0
+C01882,31,Jaipur,Gig Worker,24900.0,729.0
+C01883,27,LUCKNOW ,Self-Employed,97500.0,660.0
+C01884,54,Bengaluru,Self-Employed,123500.0,696.0
+C01885,45,Delhi,Salaried,29000.0,584.0
+C01886,28,Pune,Gig Worker,52300.0,690.0
+C01887,46,Bengaluru,Salaried,30300.0,693.0
+C01888,37,Lucknow,Salaried,40600.0,816.0
+C01889,23,Mumbai,Gig Worker,105000.0,564.0
+C01890,38,Mumbai,Salaried,37800.0,670.0
+C01891,28,Delhi,Salaried,41000.0,780.0
+C01892,30,Pune,Self-Employed,30500.0,673.0
+C01893,55,Lucknow,Salaried,78100.0,678.0
+C01894,48,Delhi,Salaried,10700.0,632.0
+C01895,26,Pune,Self-Employed,38200.0,625.0
+C01896,54,Lucknow,Self-Employed,45700.0,562.0
+C01897,43,Delhi,Self-Employed,34600.0,646.0
+C01898,55,Delhi,Salaried,68800.0,621.0
+C01899,50,Pune,Salaried,80100.0,698.0
+C01900,34,PUNE ,Self-Employed,24700.0,635.0
+C01901,41,DELHI ,Salaried,119600.0,656.0
+C01902,41,Jaipur,Salaried,24600.0,658.0
+C01903,49,Bengaluru,Salaried,83300.0,687.0
+C01904,30,Lucknow,Salaried,49900.0,653.0
+C01905,33,Jaipur,Salaried,37200.0,616.0
+C01906,30,Jaipur,Self-Employed,38800.0,696.0
+C01907,32,Bengaluru,Gig Worker,45900.0,765.0
+C01908,27,Mumbai,Salaried,51200.0,699.0
+C01909,22,Bengaluru,Self-Employed,30800.0,647.0
+C01910,57,Delhi,Salaried,42000.0,681.0
+C01911,23,Pune,Salaried,33000.0,546.0
+C01912,55,Delhi,Self-Employed,27000.0,680.0
+C01913,21,Bengaluru,Salaried,32300.0,662.0
+C01914,51,Delhi,Gig Worker,27800.0,625.0
+C01915,33,Mumbai,Salaried,38600.0,637.0
+C01916,41,Mumbai,Salaried,56600.0,661.0
+C01917,32,Bengaluru,Salaried,49200.0,759.0
+C01918,40,Jaipur,Salaried,113400.0,766.0
+C01919,38,Delhi,Gig Worker,17200.0,625.0
+C01920,41,Jaipur,Self-Employed,57600.0,654.0
+C01921,36,Jaipur,Salaried,46800.0,656.0
+C01922,41,Mumbai,Salaried,67300.0,747.0
+C01923,53,Pune,Self-Employed,64400.0,700.0
+C01924,37,MUMBAI ,Self-Employed,43300.0,696.0
+C01925,35,Delhi,Salaried,50400.0,728.0
+C01926,26,Bengaluru,Salaried,33400.0,648.0
+C01927,35,Delhi,Salaried,61500.0,785.0
+C01928,25,Jaipur,Salaried,20000.0,690.0
+C01929,28,Lucknow,Salaried,66100.0,630.0
+C01930,58,Jaipur,Salaried,46100.0,674.0
+C01931,24,Bengaluru,Salaried,37500.0,776.0
+C01932,39,Bengaluru,Salaried,42000.0,660.0
+C01933,53,Lucknow,Salaried,43400.0,756.0
+C01934,58,Mumbai,Gig Worker,83600.0,646.0
+C01935,26,Delhi,Salaried,199800.0,636.0
+C01936,27,Bengaluru,Salaried,80700.0,736.0
+C01937,35,Mumbai,Salaried,36200.0,629.0
+C01938,42,Mumbai,Salaried,61900.0,748.0
+C01939,58,Delhi,Self-Employed,63100.0,715.0
+C01940,29,Bengaluru,Salaried,30800.0,629.0
+C01941,27,Mumbai,Salaried,26400.0,685.0
+C01942,30,Delhi,Gig Worker,45300.0,652.0
+C01943,55,Delhi,Self-Employed,67100.0,714.0
+C01944,22,Mumbai,Self-Employed,22600.0,822.0
+C01945,35,Jaipur,Salaried,33700.0,664.0
+C01946,25,Mumbai,Salaried,60300.0,727.0
+C01947,27,Pune,Self-Employed,47500.0,692.0
+C01948,56,Pune,Salaried,88200.0,692.0
+C01949,21,Mumbai,Self-Employed,24700.0,678.0
+C01950,33,Jaipur,Self-Employed,134400.0,630.0
+C01951,56,Pune,Salaried,23300.0,713.0
+C01952,44,BENGALURU ,Salaried,18700.0,670.0
+C01953,23,Delhi,Salaried,45400.0,627.0
+C01954,39,Delhi,Salaried,,761.0
+C01955,58,Lucknow,Self-Employed,45800.0,697.0
+C01956,36,Jaipur,Self-Employed,45100.0,674.0
+C01957,41,Lucknow,Salaried,42700.0,784.0
+C01958,41,Lucknow,Self-Employed,31900.0,561.0
+C01959,46,Delhi,Salaried,56700.0,779.0
+C01960,28,Jaipur,Self-Employed,40400.0,628.0
+C01961,53,Bengaluru,Salaried,76600.0,705.0
+C01962,59,Jaipur,Self-Employed,43000.0,649.0
+C01963,26,Delhi,Self-Employed,30200.0,625.0
+C01964,52,Mumbai,Salaried,21800.0,782.0
+C01965,52,PUNE ,Salaried,43200.0,820.0
+C01966,49,JAIPUR ,Self-Employed,26300.0,675.0
+C01967,35,Bengaluru,Salaried,25400.0,713.0
+C01968,39,Mumbai,Self-Employed,59100.0,694.0
+C01969,53,Mumbai,Gig Worker,21000.0,811.0
+C01970,26,Lucknow,Self-Employed,88000.0,542.0
+C01971,53,Mumbai,Salaried,50100.0,716.0
+C01972,56,Bengaluru,Self-Employed,45700.0,639.0
+C01973,47,Bengaluru,Gig Worker,29300.0,525.0
+C01974,34,Mumbai,Salaried,65800.0,665.0
+C01975,42,Bengaluru,Salaried,46600.0,819.0
+C01976,22,Mumbai,Salaried,34200.0,644.0
+C01977,57,Jaipur,Self-Employed,51000.0,745.0
+C01978,34,Lucknow,Salaried,21900.0,774.0
+C01979,23,Lucknow,Salaried,22300.0,689.0
+C01980,51,Bengaluru,Salaried,28200.0,698.0
+C01981,46,Bengaluru,Self-Employed,54600.0,570.0
+C01982,45,Pune,Salaried,46600.0,640.0
+C01983,23,Jaipur,Self-Employed,74800.0,753.0
+C01984,50,Bengaluru,Self-Employed,30800.0,694.0
+C01985,45,Pune,Gig Worker,60400.0,716.0
+C01986,51,Pune,Gig Worker,44300.0,699.0
+C01987,53,Pune,Salaried,30500.0,843.0
+C01988,29,Pune,Self-Employed,55500.0,660.0
+C01989,29,Delhi,Salaried,45300.0,802.0
+C01990,57,Bengaluru,Gig Worker,35100.0,699.0
+C01991,41,Bengaluru,Salaried,47500.0,809.0
+C01992,38,Delhi,Self-Employed,44000.0,604.0
+C01993,32,Jaipur,Self-Employed,43500.0,703.0
+C01994,45,Bengaluru,Salaried,38700.0,662.0
+C01995,50,Delhi,Self-Employed,25900.0,700.0
+C01996,21,Jaipur,Salaried,48200.0,776.0
+C01997,42,Pune,Salaried,32500.0,717.0
+C01998,59,Pune,Salaried,29500.0,775.0
+C01999,31,Mumbai,Salaried,41800.0,643.0
+C02000,31,Jaipur,Salaried,64900.0,632.0
+C02001,55,Mumbai,Gig Worker,50700.0,691.0
+C02002,23,Bengaluru,Salaried,36700.0,687.0
+C02003,36,DELHI ,Salaried,36100.0,677.0
+C02004,38,Pune,Gig Worker,62100.0,623.0
+C02005,52,Pune,Self-Employed,15900.0,774.0
+C02006,26,Bengaluru,Salaried,66800.0,665.0
+C02007,37,Bengaluru,Gig Worker,20100.0,790.0
+C02008,26,Jaipur,Salaried,,691.0
+C02009,51,Pune,Salaried,37000.0,735.0
+C02010,45,Mumbai,Salaried,123800.0,729.0
+C02011,40,Lucknow,Self-Employed,99200.0,632.0
+C02012,36,Pune,Salaried,,716.0
+C02013,26,Lucknow,Salaried,54700.0,825.0
+C02014,56,Lucknow,Self-Employed,20200.0,708.0
+C02015,46,Lucknow,Salaried,50000.0,753.0
+C02016,33,Pune,Salaried,36400.0,739.0
+C02017,37,Bengaluru,Self-Employed,32300.0,711.0
+C02018,49,Delhi,Self-Employed,50000.0,703.0
+C02019,49,Bengaluru,Salaried,37700.0,728.0
+C02020,38,Pune,Salaried,69000.0,743.0
+C02021,32,Bengaluru,Gig Worker,19500.0,595.0
+C02022,46,Jaipur,Salaried,48200.0,707.0
+C02023,46,Delhi,Salaried,31400.0,677.0
+C02024,44,Mumbai,Salaried,38800.0,663.0
+C02025,23,Bengaluru,Salaried,53500.0,781.0
+C02026,39,Mumbai,Gig Worker,28200.0,639.0
+C02027,44,Delhi,Salaried,50200.0,592.0
+C02028,58,Delhi,Salaried,42400.0,746.0
+C02029,41,Jaipur,Salaried,34600.0,591.0
+C02030,34,Bengaluru,Salaried,37700.0,555.0
+C02031,42,Delhi,Salaried,43500.0,754.0
+C02032,27,Delhi,Gig Worker,33000.0,701.0
+C02033,24,Bengaluru,Self-Employed,46800.0,723.0
+C02034,47,Delhi,Salaried,41100.0,659.0
+C02035,59,Pune,Salaried,35400.0,593.0
+C02036,53,JAIPUR ,Salaried,95400.0,607.0
+C02037,43,Mumbai,Salaried,56200.0,671.0
+C02038,22,Bengaluru,Salaried,39300.0,601.0
+C02039,59,Delhi,Salaried,49800.0,711.0
+C02040,38,Mumbai,Self-Employed,29400.0,658.0
+C02041,32,Jaipur,Gig Worker,38300.0,703.0
+C02042,55,Bengaluru,Salaried,40400.0,701.0
+C02043,50,Jaipur,Gig Worker,26600.0,717.0
+C02044,50,MUMBAI ,Salaried,,725.0
+C02045,31,Mumbai,Salaried,37100.0,666.0
+C02046,59,Bengaluru,Self-Employed,39700.0,703.0
+C02047,38,Bengaluru,Salaried,36100.0,707.0
+C02048,41,Lucknow,Salaried,176600.0,520.0
+C02049,50,DELHI ,Self-Employed,34600.0,735.0
+C02050,46,Jaipur,Salaried,18400.0,700.0
+C02051,27,Jaipur,Self-Employed,22700.0,729.0
+C02052,32,BENGALURU ,Salaried,65600.0,600.0
+C02053,35,Mumbai,Self-Employed,85100.0,668.0
+C02054,57,Bengaluru,Salaried,34300.0,614.0
+C02055,48,MUMBAI ,Salaried,82900.0,742.0
+C02056,35,Jaipur,Salaried,65100.0,592.0
+C02057,49,Bengaluru,Self-Employed,42800.0,625.0
+C02058,49,Lucknow,Salaried,41500.0,727.0
+C02059,36,Bengaluru,Gig Worker,50600.0,646.0
+C02060,36,Bengaluru,Salaried,69200.0,625.0
+C02061,55,Pune,Salaried,55800.0,753.0
+C02062,42,Bengaluru,Salaried,34400.0,756.0
+C02063,26,Lucknow,Salaried,43100.0,741.0
+C02064,49,Delhi,Gig Worker,113700.0,749.0
+C02065,43,Lucknow,Salaried,52200.0,674.0
+C02066,40,Jaipur,Self-Employed,69000.0,676.0
+C02067,49,Jaipur,Salaried,59500.0,645.0
+C02068,56,Bengaluru,Salaried,52700.0,702.0
+C02069,33,Jaipur,Self-Employed,49000.0,653.0
+C02070,37,MUMBAI ,Gig Worker,,660.0
+C02071,28,Pune,Self-Employed,64400.0,732.0
+C02072,46,Delhi,Salaried,52500.0,773.0
+C02073,36,Mumbai,Self-Employed,34100.0,718.0
+C02074,34,Bengaluru,Self-Employed,55500.0,816.0
+C02075,48,Mumbai,Salaried,45200.0,641.0
+C02076,36,Mumbai,Self-Employed,40600.0,561.0
+C02077,39,Jaipur,Salaried,155700.0,740.0
+C02078,38,Mumbai,Self-Employed,23300.0,636.0
+C02079,31,PUNE ,Gig Worker,71800.0,671.0
+C02080,25,Delhi,Gig Worker,31600.0,566.0
+C02081,53,Pune,Self-Employed,49500.0,627.0
+C02082,24,Jaipur,Self-Employed,148100.0,585.0
+C02083,33,Mumbai,Self-Employed,30200.0,660.0
+C02084,47,Pune,Salaried,33700.0,662.0
+C02085,26,Lucknow,Salaried,46300.0,696.0
+C02086,46,Jaipur,Salaried,31800.0,777.0
+C02087,49,Mumbai,Salaried,69400.0,737.0
+C02088,46,Bengaluru,Gig Worker,36700.0,576.0
+C02089,32,Pune,Self-Employed,62600.0,733.0
+C02090,21,Mumbai,Salaried,25600.0,698.0
+C02091,55,Jaipur,Salaried,,683.0
+C02092,33,Mumbai,Self-Employed,42100.0,688.0
+C02093,52,Jaipur,Salaried,23000.0,704.0
+C02094,28,Delhi,Self-Employed,92300.0,642.0
+C02095,27,Delhi,Gig Worker,,677.0
+C02096,51,Lucknow,Salaried,29200.0,773.0
+C02097,57,Jaipur,Salaried,56200.0,641.0
+C02098,54,Jaipur,Salaried,35800.0,618.0
+C02099,50,Lucknow,Salaried,23500.0,686.0
+C02100,30,Mumbai,Salaried,116800.0,611.0
+C02101,56,Mumbai,Salaried,29700.0,569.0
+C02102,47,Delhi,Salaried,42700.0,666.0
+C02103,27,Bengaluru,Salaried,42400.0,791.0
+C02104,26,Mumbai,Salaried,64200.0,687.0
+C02105,54,Lucknow,Self-Employed,57400.0,703.0
+C02106,31,Delhi,Salaried,32100.0,541.0
+C02107,50,DELHI ,Self-Employed,40300.0,721.0
+C02108,26,Mumbai,Salaried,42100.0,697.0
+C02109,31,Delhi,Salaried,65300.0,643.0
+C02110,32,Mumbai,Salaried,27600.0,703.0
+C02111,31,Pune,Self-Employed,115600.0,702.0
+C02112,47,Mumbai,Salaried,33100.0,616.0
+C02113,56,Bengaluru,Salaried,46400.0,713.0
+C02114,56,Lucknow,Salaried,,774.0
+C02115,49,Bengaluru,Gig Worker,26000.0,674.0
+C02116,28,Pune,Salaried,31500.0,629.0
+C02117,58,Mumbai,Salaried,30100.0,678.0
+C02118,42,Delhi,Self-Employed,38700.0,750.0
+C02119,42,Mumbai,Salaried,30000.0,604.0
+C02120,48,Lucknow,Salaried,63800.0,730.0
+C02121,50,Bengaluru,Self-Employed,32800.0,643.0
+C02122,58,Mumbai,Salaried,31200.0,707.0
+C02123,43,BENGALURU ,Salaried,39100.0,650.0
+C02124,44,Jaipur,Salaried,72900.0,650.0
+C02125,50,Pune,Salaried,51400.0,797.0
+C02126,30,Bengaluru,Gig Worker,44600.0,591.0
+C02127,33,Jaipur,Self-Employed,24500.0,724.0
+C02128,45,Pune,Salaried,,811.0
+C02129,23,Pune,Salaried,26200.0,738.0
+C02130,33,Delhi,Self-Employed,84000.0,597.0
+C02131,49,Delhi,Self-Employed,59200.0,600.0
+C02132,59,Lucknow,Salaried,31600.0,637.0
+C02133,41,BENGALURU ,Gig Worker,36200.0,701.0
+C02134,36,Mumbai,Salaried,32200.0,706.0
+C02135,38,Bengaluru,Self-Employed,31300.0,601.0
+C02136,47,Delhi,Salaried,57400.0,629.0
+C02137,42,Jaipur,Salaried,41000.0,633.0
+C02138,21,Delhi,Self-Employed,119000.0,677.0
+C02139,42,Jaipur,Self-Employed,81900.0,829.0
+C02140,36,Bengaluru,Salaried,84100.0,625.0
+C02141,48,Mumbai,Salaried,63100.0,622.0
+C02142,55,Delhi,Self-Employed,38600.0,611.0
+C02143,58,Jaipur,Salaried,61000.0,734.0
+C02144,44,Delhi,Salaried,39900.0,687.0
+C02145,35,Delhi,Self-Employed,97100.0,627.0
+C02146,38,Pune,Salaried,55900.0,665.0
+C02147,27,Mumbai,Salaried,52500.0,635.0
+C02148,57,Mumbai,Salaried,49400.0,711.0
+C02149,54,Mumbai,Gig Worker,102000.0,878.0
+C02150,54,Jaipur,Salaried,24500.0,729.0
+C02151,33,Mumbai,Self-Employed,106600.0,683.0
+C02152,33,Delhi,Gig Worker,42900.0,643.0
+C02153,54,Mumbai,Self-Employed,24800.0,596.0
+C02154,42,Delhi,Salaried,33200.0,741.0
+C02155,48,Mumbai,Salaried,22200.0,738.0
+C02156,40,Delhi,Salaried,62600.0,657.0
+C02157,38,Delhi,Salaried,29200.0,775.0
+C02158,45,Mumbai,Gig Worker,50300.0,691.0
+C02159,52,Jaipur,Self-Employed,77700.0,744.0
+C02160,34,Delhi,Salaried,34500.0,711.0
+C02161,52,Delhi,Salaried,41300.0,678.0
+C02162,30,Lucknow,Gig Worker,25900.0,623.0
+C02163,36,Lucknow,Salaried,39200.0,680.0
+C02164,56,Pune,Self-Employed,148500.0,749.0
+C02165,58,Mumbai,Salaried,66200.0,654.0
+C02166,57,Mumbai,Self-Employed,41400.0,721.0
+C02167,33,Delhi,Self-Employed,35400.0,614.0
+C02168,53,Delhi,Salaried,45700.0,745.0
+C02169,57,Mumbai,Salaried,49400.0,712.0
+C02170,59,Bengaluru,Self-Employed,38600.0,606.0
+C02171,21,Mumbai,Salaried,59200.0,674.0
+C02172,50,Bengaluru,Salaried,30400.0,755.0
+C02173,59,Mumbai,Salaried,30300.0,602.0
+C02174,50,MUMBAI ,Salaried,55100.0,615.0
+C02175,30,Jaipur,Self-Employed,27600.0,685.0
+C02176,50,Jaipur,Salaried,64700.0,839.0
+C02177,25,Mumbai,Salaried,46300.0,643.0
+C02178,39,Bengaluru,Gig Worker,20500.0,725.0
+C02179,45,Mumbai,Salaried,49000.0,708.0
+C02180,38,Delhi,Salaried,21800.0,649.0
+C02181,48,Pune,Self-Employed,63700.0,701.0
+C02182,30,Delhi,Gig Worker,41700.0,659.0
+C02183,44,Mumbai,Salaried,107300.0,665.0
+C02184,46,Bengaluru,Self-Employed,75500.0,574.0
+C02185,45,Delhi,Salaried,28900.0,688.0
+C02186,32,Delhi,Salaried,18800.0,753.0
+C02187,32,Mumbai,Gig Worker,33200.0,694.0
+C02188,31,Lucknow,Gig Worker,26900.0,766.0
+C02189,39,Bengaluru,Salaried,106000.0,731.0
+C02190,43,Mumbai,Salaried,,686.0
+C02191,35,Delhi,Salaried,71000.0,646.0
+C02192,36,Bengaluru,Salaried,41000.0,656.0
+C02193,32,Delhi,Gig Worker,43000.0,587.0
+C02194,29,Bengaluru,Self-Employed,46000.0,671.0
+C02195,46,Pune,Salaried,76700.0,700.0
+C02196,52,Mumbai,Salaried,53600.0,810.0
+C02197,32,Mumbai,Salaried,29000.0,727.0
+C02198,54,Delhi,Salaried,96800.0,629.0
+C02199,43,DELHI ,Self-Employed,40900.0,589.0
+C02200,27,Mumbai,Salaried,38000.0,676.0
+C02201,35,Jaipur,Salaried,13100.0,747.0
+C02202,21,Mumbai,Self-Employed,62000.0,675.0
+C02203,22,Bengaluru,Gig Worker,48800.0,728.0
+C02204,34,Pune,Salaried,48800.0,677.0
+C02205,38,Delhi,Salaried,38900.0,740.0
+C02206,52,Delhi,Salaried,36000.0,578.0
+C02207,26,Mumbai,Salaried,39500.0,802.0
+C02208,53,Pune,Salaried,57400.0,612.0
+C02209,30,Mumbai,Self-Employed,62200.0,746.0
+C02210,26,Pune,Salaried,42000.0,671.0
+C02211,48,JAIPUR ,Salaried,71500.0,682.0
+C02212,51,Pune,Self-Employed,45000.0,673.0
+C02213,44,LUCKNOW ,Salaried,37200.0,708.0
+C02214,25,Pune,Self-Employed,51000.0,722.0
+C02215,25,Jaipur,Self-Employed,25300.0,764.0
+C02216,36,Jaipur,Self-Employed,51800.0,789.0
+C02217,38,Pune,Self-Employed,23300.0,713.0
+C02218,59,Jaipur,Self-Employed,29400.0,810.0
+C02219,32,Lucknow,Self-Employed,18800.0,697.0
+C02220,28,Bengaluru,Salaried,43100.0,765.0
+C02221,57,Bengaluru,Salaried,96200.0,720.0
+C02222,27,Bengaluru,Salaried,44200.0,652.0
+C02223,22,Jaipur,Salaried,62300.0,703.0
+C02224,37,Mumbai,Salaried,134400.0,725.0
+C02225,36,Jaipur,Salaried,55900.0,688.0
+C02226,45,Jaipur,Salaried,33000.0,719.0
+C02227,55,Lucknow,Salaried,35200.0,751.0
+C02228,57,Mumbai,Salaried,46600.0,688.0
+C02229,32,Pune,Self-Employed,35100.0,484.0
+C02230,59,Pune,Salaried,36300.0,807.0
+C02231,45,Lucknow,Self-Employed,72600.0,669.0
+C02232,23,Lucknow,Salaried,74000.0,632.0
+C02233,57,BENGALURU ,Self-Employed,22200.0,611.0
+C02234,26,Bengaluru,Self-Employed,32300.0,666.0
+C02235,43,Delhi,Salaried,37800.0,651.0
+C02236,51,Lucknow,Gig Worker,61100.0,638.0
+C02237,30,Mumbai,Salaried,78000.0,642.0
+C02238,31,Pune,Salaried,157300.0,727.0
+C02239,39,Jaipur,Self-Employed,37800.0,832.0
+C02240,55,Bengaluru,Salaried,38700.0,747.0
+C02241,29,Delhi,Salaried,60800.0,769.0
+C02242,46,Delhi,Salaried,34300.0,664.0
+C02243,38,Jaipur,Salaried,43800.0,697.0
+C02244,25,Bengaluru,Salaried,38700.0,720.0
+C02245,48,Delhi,Salaried,14300.0,644.0
+C02246,53,PUNE ,Salaried,49300.0,660.0
+C02247,43,Mumbai,Self-Employed,43000.0,750.0
+C02248,27,Jaipur,Salaried,82600.0,766.0
+C02249,27,Mumbai,Salaried,46700.0,695.0
+C02250,37,Delhi,Self-Employed,26500.0,606.0
+C02251,40,Delhi,Salaried,41500.0,669.0
+C02252,42,Bengaluru,Salaried,18200.0,589.0
+C02253,30,Bengaluru,Self-Employed,27000.0,695.0
+C02254,40,Pune,Gig Worker,62100.0,708.0
+C02255,32,Bengaluru,Salaried,41700.0,671.0
+C02256,47,Mumbai,Salaried,70600.0,707.0
+C02257,52,Mumbai,Self-Employed,19200.0,719.0
+C02258,46,Mumbai,Gig Worker,41800.0,708.0
+C02259,21,Lucknow,Salaried,37600.0,606.0
+C02260,59,Delhi,Salaried,71700.0,672.0
+C02261,21,Lucknow,Salaried,63100.0,719.0
+C02262,59,MUMBAI ,Salaried,62300.0,801.0
+C02263,22,Delhi,Gig Worker,93300.0,671.0
+C02264,41,Mumbai,Self-Employed,39500.0,729.0
+C02265,25,Delhi,Salaried,85000.0,751.0
+C02266,24,Jaipur,Self-Employed,29100.0,676.0
+C02267,47,Bengaluru,Self-Employed,28700.0,770.0
+C02268,49,Mumbai,Salaried,65400.0,774.0
+C02269,25,Pune,Self-Employed,23700.0,787.0
+C02270,59,Bengaluru,Salaried,60300.0,722.0
+C02271,33,Lucknow,Salaried,48800.0,855.0
+C02272,33,Lucknow,Salaried,75500.0,647.0
+C02273,32,Pune,Salaried,45400.0,839.0
+C02274,38,Jaipur,Gig Worker,47800.0,744.0
+C02275,27,Jaipur,Salaried,58600.0,784.0
+C02276,37,Bengaluru,Salaried,34600.0,668.0
+C02277,29,Pune,Salaried,33900.0,749.0
+C02278,23,Delhi,Salaried,,790.0
+C02279,35,PUNE ,Salaried,46000.0,614.0
+C02280,47,Lucknow,Self-Employed,38800.0,679.0
+C02281,50,Delhi,Salaried,44900.0,540.0
+C02282,34,Jaipur,Salaried,95600.0,678.0
+C02283,33,Lucknow,Self-Employed,38200.0,633.0
+C02284,51,Mumbai,Salaried,37700.0,675.0
+C02285,47,Bengaluru,Self-Employed,21600.0,880.0
+C02286,53,Lucknow,Salaried,45700.0,810.0
+C02287,56,Lucknow,Salaried,62700.0,589.0
+C02288,53,Delhi,Self-Employed,67900.0,729.0
+C02289,57,Mumbai,Self-Employed,49000.0,746.0
+C02290,37,Pune,Self-Employed,71700.0,666.0
+C02291,36,Mumbai,Salaried,64800.0,702.0
+C02292,33,Mumbai,Salaried,76900.0,709.0
+C02293,30,Delhi,Self-Employed,72600.0,596.0
+C02294,50,Delhi,Salaried,94500.0,618.0
+C02295,48,BENGALURU ,Self-Employed,43200.0,702.0
+C02296,52,Pune,Salaried,25700.0,697.0
+C02297,27,PUNE ,Self-Employed,62900.0,640.0
+C02298,40,Pune,Salaried,66300.0,634.0
+C02299,29,Mumbai,Salaried,94500.0,684.0
+C02300,55,Mumbai,Salaried,83000.0,752.0
+C02301,31,Delhi,Salaried,111900.0,685.0
+C02302,26,Delhi,Self-Employed,61600.0,804.0
+C02303,43,Mumbai,Salaried,51700.0,641.0
+C02304,55,Delhi,Salaried,25000.0,704.0
+C02305,56,Delhi,Gig Worker,53600.0,665.0
+C02306,24,Delhi,Self-Employed,36400.0,731.0
+C02307,33,Pune,Salaried,51300.0,635.0
+C02308,26,Bengaluru,Gig Worker,47800.0,825.0
+C02309,33,Lucknow,Salaried,57700.0,572.0
+C02310,41,JAIPUR ,Self-Employed,44600.0,810.0
+C02311,31,Bengaluru,Salaried,71000.0,696.0
+C02312,23,Delhi,Salaried,13700.0,729.0
+C02313,40,BENGALURU ,Salaried,50800.0,783.0
+C02314,23,Delhi,Salaried,80100.0,750.0
+C02315,29,Mumbai,Salaried,108200.0,639.0
+C02316,21,Mumbai,Salaried,64800.0,732.0
+C02317,24,MUMBAI ,Self-Employed,99500.0,821.0
+C02318,38,Mumbai,Salaried,50300.0,628.0
+C02319,54,Pune,Salaried,46700.0,838.0
+C02320,51,Jaipur,Gig Worker,59200.0,717.0
+C02321,24,Pune,Self-Employed,46600.0,660.0
+C02322,22,Bengaluru,Gig Worker,32800.0,627.0
+C02323,34,Bengaluru,Salaried,37000.0,674.0
+C02324,46,Delhi,Salaried,28300.0,553.0
+C02325,50,Pune,Salaried,59100.0,661.0
+C02326,53,Bengaluru,Salaried,46900.0,672.0
+C02327,34,Mumbai,Salaried,39700.0,615.0
+C02328,27,Mumbai,Self-Employed,36100.0,742.0
+C02329,22,Lucknow,Self-Employed,58500.0,675.0
+C02330,26,Bengaluru,Self-Employed,66300.0,645.0
+C02331,23,Bengaluru,Salaried,28000.0,667.0
+C02332,54,Bengaluru,Self-Employed,26100.0,715.0
+C02333,31,Mumbai,Salaried,71600.0,695.0
+C02334,53,Bengaluru,Gig Worker,25100.0,641.0
+C02335,42,Mumbai,Salaried,59700.0,699.0
+C02336,42,Mumbai,Salaried,96500.0,686.0
+C02337,38,Pune,Salaried,,610.0
+C02338,52,Delhi,Self-Employed,65000.0,670.0
+C02339,22,Jaipur,Gig Worker,64100.0,731.0
+C02340,24,Mumbai,Gig Worker,128500.0,730.0
+C02341,37,Pune,Self-Employed,16300.0,674.0
+C02342,36,Pune,Gig Worker,37800.0,737.0
+C02343,42,Pune,Self-Employed,68300.0,621.0
+C02344,49,Bengaluru,Salaried,40100.0,624.0
+C02345,43,Lucknow,Self-Employed,81500.0,672.0
+C02346,31,Bengaluru,Salaried,45800.0,795.0
+C02347,33,Pune,Salaried,49500.0,701.0
+C02348,50,Pune,Salaried,41200.0,671.0
+C02349,28,MUMBAI ,Salaried,36900.0,798.0
+C02350,40,Mumbai,Gig Worker,36500.0,670.0
+C02351,42,Mumbai,Gig Worker,52700.0,846.0
+C02352,50,Mumbai,Salaried,32900.0,654.0
+C02353,48,Mumbai,Self-Employed,71600.0,619.0
+C02354,39,Mumbai,Salaried,62600.0,678.0
+C02355,33,Bengaluru,Salaried,76500.0,673.0
+C02356,35,Delhi,Salaried,28100.0,633.0
+C02357,37,Jaipur,Salaried,21700.0,872.0
+C02358,29,Mumbai,Salaried,,712.0
+C02359,45,Pune,Salaried,171900.0,722.0
+C02360,29,Delhi,Salaried,82400.0,658.0
+C02361,46,Bengaluru,Salaried,36300.0,650.0
+C02362,50,Delhi,Gig Worker,,762.0
+C02363,58,Pune,Salaried,64700.0,573.0
+C02364,25,Mumbai,Salaried,25200.0,610.0
+C02365,50,Lucknow,Salaried,86400.0,673.0
+C02366,24,Mumbai,Salaried,43200.0,785.0
+C02367,34,Bengaluru,Salaried,44800.0,664.0
+C02368,27,Mumbai,Salaried,47100.0,719.0
+C02369,27,Bengaluru,Self-Employed,78000.0,692.0
+C02370,27,Bengaluru,Salaried,33200.0,781.0
+C02371,22,Mumbai,Self-Employed,21600.0,579.0
+C02372,53,Delhi,Salaried,53900.0,742.0
+C02373,23,Delhi,Salaried,18600.0,676.0
+C02374,36,Delhi,Salaried,40700.0,755.0
+C02375,48,Lucknow,Salaried,79500.0,633.0
+C02376,59,Mumbai,Salaried,60500.0,692.0
+C02377,54,Delhi,Salaried,74500.0,683.0
+C02378,26,Lucknow,Salaried,61600.0,620.0
+C02379,59,Delhi,Self-Employed,138000.0,600.0
+C02380,46,Mumbai,Salaried,35800.0,649.0
+C02381,28,Pune,Salaried,55800.0,699.0
+C02382,38,Lucknow,Self-Employed,38300.0,637.0
+C02383,56,Pune,Salaried,71700.0,667.0
+C02384,36,Bengaluru,Self-Employed,45400.0,558.0
+C02385,28,Lucknow,Gig Worker,101100.0,664.0
+C02386,55,Delhi,Gig Worker,36700.0,762.0
+C02387,58,Lucknow,Salaried,87800.0,739.0
+C02388,59,Jaipur,Salaried,60900.0,684.0
+C02389,58,Lucknow,Self-Employed,46000.0,707.0
+C02390,55,Mumbai,Self-Employed,59500.0,632.0
+C02391,38,Delhi,Self-Employed,52400.0,804.0
+C02392,28,Pune,Salaried,54700.0,835.0
+C02393,45,Bengaluru,Salaried,42500.0,702.0
+C02394,29,Bengaluru,Salaried,34000.0,871.0
+C02395,39,LUCKNOW ,Salaried,40100.0,642.0
+C02396,46,Bengaluru,Salaried,21900.0,602.0
+C02397,57,MUMBAI ,Gig Worker,68100.0,640.0
+C02398,32,Mumbai,Salaried,26700.0,675.0
+C02399,30,Delhi,Self-Employed,42300.0,852.0
+C02400,49,Delhi,Gig Worker,62400.0,670.0
+C02401,21,DELHI ,Salaried,68000.0,630.0
+C02402,43,Jaipur,Salaried,21000.0,627.0
+C02403,50,Pune,Self-Employed,44700.0,770.0
+C02404,42,Bengaluru,Salaried,57300.0,760.0
+C02405,35,Mumbai,Salaried,47700.0,656.0
+C02406,53,Pune,Self-Employed,85400.0,559.0
+C02407,35,Jaipur,Self-Employed,32200.0,611.0
+C02408,48,Jaipur,Self-Employed,18500.0,810.0
+C02409,39,Bengaluru,Gig Worker,67100.0,738.0
+C02410,22,Jaipur,Salaried,36600.0,695.0
+C02411,41,Bengaluru,Self-Employed,21100.0,821.0
+C02412,22,Bengaluru,Self-Employed,43400.0,827.0
+C02413,57,Jaipur,Self-Employed,81100.0,687.0
+C02414,44,Mumbai,Self-Employed,26400.0,689.0
+C02415,35,Mumbai,Self-Employed,133400.0,649.0
+C02416,39,Mumbai,Gig Worker,32000.0,670.0
+C02417,45,Bengaluru,Salaried,48500.0,586.0
+C02418,31,Bengaluru,Self-Employed,26900.0,586.0
+C02419,32,Pune,Salaried,47500.0,569.0
+C02420,37,MUMBAI ,Salaried,43900.0,766.0
+C02421,31,Delhi,Self-Employed,23900.0,581.0
+C02422,50,Jaipur,Self-Employed,166300.0,826.0
+C02423,25,Mumbai,Salaried,37300.0,639.0
+C02424,53,Lucknow,Salaried,37300.0,812.0
+C02425,34,Delhi,Salaried,72100.0,664.0
+C02426,42,Bengaluru,Salaried,105500.0,580.0
+C02427,27,Bengaluru,Salaried,77400.0,780.0
+C02428,36,Jaipur,Gig Worker,27200.0,788.0
+C02429,50,Delhi,Salaried,51300.0,627.0
+C02430,31,Lucknow,Gig Worker,20000.0,667.0
+C02431,26,Bengaluru,Salaried,70000.0,627.0
+C02432,41,Bengaluru,Self-Employed,22300.0,682.0
+C02433,27,Bengaluru,Salaried,32500.0,698.0
+C02434,33,Delhi,Self-Employed,46600.0,665.0
+C02435,38,Bengaluru,Self-Employed,57000.0,563.0
+C02436,42,Mumbai,Self-Employed,41500.0,649.0
+C02437,45,MUMBAI ,Gig Worker,92400.0,739.0
+C02438,47,Pune,Salaried,64600.0,675.0
+C02439,53,Bengaluru,Salaried,62300.0,667.0
+C02440,23,Delhi,Salaried,26800.0,625.0
+C02441,35,Delhi,Self-Employed,,647.0
+C02442,21,Delhi,Salaried,32500.0,789.0
+C02443,21,Delhi,Salaried,101900.0,610.0
+C02444,29,Bengaluru,Salaried,115800.0,740.0
+C02445,44,Delhi,Salaried,58700.0,693.0
+C02446,55,Jaipur,Self-Employed,74200.0,707.0
+C02447,51,Delhi,Self-Employed,11600.0,639.0
+C02448,46,Delhi,Self-Employed,42700.0,665.0
+C02449,51,Jaipur,Self-Employed,76600.0,690.0
+C02450,27,Mumbai,Gig Worker,70700.0,654.0
+C02451,53,Mumbai,Salaried,26900.0,713.0
+C02452,55,Lucknow,Gig Worker,40900.0,722.0
+C02453,24,Lucknow,Salaried,14900.0,842.0
+C02454,39,Pune,Self-Employed,56200.0,709.0
+C02455,53,Delhi,Self-Employed,20000.0,556.0
+C02456,39,BENGALURU ,Salaried,77600.0,771.0
+C02457,53,Lucknow,Salaried,79400.0,676.0
+C02458,57,Lucknow,Salaried,37700.0,831.0
+C02459,39,Delhi,Salaried,59000.0,793.0
+C02460,23,Mumbai,Gig Worker,42300.0,655.0
+C02461,34,Mumbai,Salaried,52000.0,741.0
+C02462,29,Delhi,Salaried,27800.0,648.0
+C02463,39,Pune,Salaried,61700.0,690.0
+C02464,43,Mumbai,Salaried,22300.0,737.0
+C02465,39,Mumbai,Salaried,20500.0,768.0
+C02466,28,Delhi,Salaried,44100.0,753.0
+C02467,32,Bengaluru,Salaried,42400.0,695.0
+C02468,47,Delhi,Salaried,52700.0,864.0
+C02469,22,Mumbai,Salaried,34800.0,664.0
+C02470,29,Delhi,Salaried,108900.0,577.0
+C02471,55,Lucknow,Self-Employed,50100.0,591.0
+C02472,24,Delhi,Salaried,51800.0,793.0
+C02473,37,Bengaluru,Salaried,51000.0,685.0
+C02474,29,Delhi,Gig Worker,73200.0,701.0
+C02475,25,Delhi,Salaried,60400.0,652.0
+C02476,37,Delhi,Salaried,56900.0,658.0
+C02477,41,Delhi,Self-Employed,64900.0,635.0
+C02478,27,Delhi,Salaried,20500.0,723.0
+C02479,24,Bengaluru,Self-Employed,20900.0,683.0
+C02480,26,Pune,Self-Employed,45100.0,720.0
+C02481,46,Delhi,Gig Worker,42700.0,714.0
+C02482,54,Bengaluru,Gig Worker,60500.0,660.0
+C02483,28,Bengaluru,Salaried,47100.0,588.0
+C02484,33,Mumbai,Self-Employed,60600.0,582.0
+C02485,34,Mumbai,Salaried,26600.0,880.0
+C02486,35,Delhi,Self-Employed,46400.0,793.0
+C02487,30,Mumbai,Salaried,25500.0,784.0
+C02488,23,Bengaluru,Salaried,55500.0,643.0
+C02489,41,Lucknow,Salaried,20000.0,691.0
+C02490,34,Lucknow,Salaried,54500.0,633.0
+C02491,34,Lucknow,Salaried,24100.0,598.0
+C02492,31,Mumbai,Salaried,39200.0,649.0
+C02493,57,Delhi,Gig Worker,69800.0,783.0
+C02494,44,Mumbai,Salaried,51700.0,749.0
+C02495,37,Mumbai,Self-Employed,22200.0,622.0
+C02496,29,Delhi,Self-Employed,34500.0,668.0
+C02497,52,Delhi,Self-Employed,23700.0,742.0
+C02498,55,Bengaluru,Salaried,21700.0,650.0
+C02499,22,Mumbai,Self-Employed,49200.0,696.0
+C02500,57,Delhi,Self-Employed,60000.0,718.0
+C02501,48,Pune,Self-Employed,56900.0,717.0
+C02502,24,Mumbai,Gig Worker,61200.0,708.0
+C02503,50,JAIPUR ,Salaried,46400.0,644.0
+C02504,25,Mumbai,Salaried,41200.0,651.0
+C02505,22,Bengaluru,Gig Worker,28800.0,611.0
+C02506,25,Delhi,Salaried,38300.0,581.0
+C02507,38,Bengaluru,Self-Employed,25700.0,682.0
+C02508,45,Delhi,Salaried,31900.0,747.0
+C02509,36,Delhi,Salaried,48500.0,593.0
+C02510,25,Bengaluru,Salaried,44200.0,709.0
+C02511,28,Mumbai,Salaried,185200.0,745.0
+C02512,54,Delhi,Gig Worker,25400.0,561.0
+C02513,58,LUCKNOW ,Salaried,44100.0,671.0
+C02514,50,Delhi,Self-Employed,24600.0,805.0
+C02515,25,Bengaluru,Salaried,39200.0,729.0
+C02516,52,Bengaluru,Gig Worker,39900.0,559.0
+C02517,47,Mumbai,Salaried,68200.0,736.0
+C02518,41,Bengaluru,Salaried,38100.0,638.0
+C02519,26,DELHI ,Salaried,42800.0,738.0
+C02520,59,Pune,Salaried,38400.0,642.0
+C02521,38,Mumbai,Gig Worker,24800.0,686.0
+C02522,22,Delhi,Gig Worker,34800.0,652.0
+C02523,29,Mumbai,Salaried,39300.0,690.0
+C02524,36,Lucknow,Salaried,48200.0,650.0
+C02525,23,Jaipur,Salaried,60000.0,674.0
+C02526,33,Lucknow,Salaried,42000.0,608.0
+C02527,39,Pune,Salaried,41600.0,724.0
+C02528,57,Pune,Salaried,21500.0,702.0
+C02529,24,Bengaluru,Self-Employed,59400.0,577.0
+C02530,43,Lucknow,Gig Worker,34100.0,760.0
+C02531,56,Bengaluru,Salaried,65300.0,678.0
+C02532,52,Mumbai,Salaried,84300.0,701.0
+C02533,57,Pune,Salaried,42800.0,744.0
+C02534,27,Bengaluru,Salaried,29400.0,713.0
+C02535,52,Delhi,Salaried,46300.0,772.0
+C02536,59,Mumbai,Self-Employed,54600.0,669.0
+C02537,33,Mumbai,Salaried,40500.0,762.0
+C02538,40,Jaipur,Self-Employed,36200.0,699.0
+C02539,41,Mumbai,Gig Worker,60100.0,726.0
+C02540,40,Jaipur,Gig Worker,,718.0
+C02541,32,Bengaluru,Self-Employed,39900.0,777.0
+C02542,58,Pune,Salaried,22200.0,740.0
+C02543,58,Delhi,Salaried,57300.0,659.0
+C02544,35,Lucknow,Salaried,,645.0
+C02545,52,Bengaluru,Gig Worker,51400.0,687.0
+C02546,36,Mumbai,Gig Worker,49900.0,637.0
+C02547,51,Mumbai,Salaried,19900.0,616.0
+C02548,43,Mumbai,Salaried,48400.0,541.0
+C02549,39,Mumbai,Salaried,58800.0,582.0
+C02550,25,Pune,Salaried,62100.0,829.0
+C02551,46,Lucknow,Gig Worker,49200.0,644.0
+C02552,33,Pune,Salaried,19200.0,823.0
+C02553,29,Bengaluru,Salaried,82800.0,718.0
+C02554,28,Bengaluru,Salaried,56100.0,687.0
+C02555,59,Jaipur,Salaried,27100.0,585.0
+C02556,25,Jaipur,Salaried,32700.0,690.0
+C02557,52,Mumbai,Self-Employed,51700.0,822.0
+C02558,54,Lucknow,Salaried,63300.0,799.0
+C02559,22,Mumbai,Salaried,37400.0,709.0
+C02560,43,Jaipur,Salaried,67600.0,610.0
+C02561,43,Lucknow,Salaried,20800.0,623.0
+C02562,34,Pune,Salaried,29200.0,630.0
+C02563,47,Delhi,Salaried,18400.0,779.0
+C02564,36,Bengaluru,Salaried,31100.0,804.0
+C02565,38,Delhi,Salaried,91900.0,704.0
+C02566,37,Jaipur,Self-Employed,117700.0,669.0
+C02567,52,Mumbai,Self-Employed,51800.0,798.0
+C02568,45,PUNE ,Gig Worker,35000.0,621.0
+C02569,35,LUCKNOW ,Salaried,42200.0,694.0
+C02570,57,Delhi,Self-Employed,57700.0,722.0
+C02571,52,Mumbai,Self-Employed,23100.0,630.0
+C02572,57,Pune,Salaried,36000.0,645.0
+C02573,49,Mumbai,Salaried,88900.0,640.0
+C02574,36,Delhi,Salaried,29100.0,789.0
+C02575,51,Delhi,Self-Employed,33300.0,824.0
+C02576,33,Mumbai,Salaried,46900.0,698.0
+C02577,31,Pune,Salaried,53000.0,671.0
+C02578,38,Bengaluru,Gig Worker,35200.0,648.0
+C02579,58,DELHI ,Salaried,48300.0,690.0
+C02580,43,Bengaluru,Gig Worker,61300.0,651.0
+C02581,35,Mumbai,Self-Employed,112700.0,683.0
+C02582,39,Mumbai,Self-Employed,44100.0,719.0
+C02583,32,Pune,Self-Employed,45800.0,662.0
+C02584,46,Mumbai,Salaried,92700.0,677.0
+C02585,34,Bengaluru,Self-Employed,36400.0,677.0
+C02586,42,Lucknow,Self-Employed,25700.0,668.0
+C02587,35,Bengaluru,Self-Employed,52200.0,659.0
+C02588,33,Bengaluru,Salaried,75700.0,743.0
+C02589,58,Delhi,Salaried,54900.0,566.0
+C02590,34,Delhi,Salaried,44600.0,800.0
+C02591,23,Delhi,Salaried,24300.0,699.0
+C02592,35,Pune,Salaried,45400.0,733.0
+C02593,41,Jaipur,Self-Employed,81200.0,741.0
+C02594,24,Delhi,Self-Employed,26800.0,640.0
+C02595,32,DELHI ,Self-Employed,41800.0,626.0
+C02596,27,Mumbai,Salaried,39200.0,618.0
+C02597,40,Bengaluru,Salaried,34100.0,673.0
+C02598,49,Bengaluru,Salaried,52100.0,739.0
+C02599,58,Pune,Salaried,56900.0,649.0
+C02600,36,Lucknow,Salaried,56700.0,733.0
+C02601,54,Mumbai,Salaried,30000.0,524.0
+C02602,29,Pune,Salaried,22200.0,663.0
+C02603,51,Bengaluru,Salaried,52500.0,772.0
+C02604,42,Mumbai,Salaried,37100.0,678.0
+C02605,50,LUCKNOW ,Salaried,106600.0,632.0
+C02606,50,Delhi,Salaried,108900.0,644.0
+C02607,41,Pune,Self-Employed,114200.0,478.0
+C02608,31,Pune,Salaried,30500.0,619.0
+C02609,41,Lucknow,Salaried,60200.0,764.0
+C02610,53,Bengaluru,Salaried,69000.0,649.0
+C02611,58,Mumbai,Gig Worker,65600.0,657.0
+C02612,57,Jaipur,Salaried,39800.0,527.0
+C02613,28,Pune,Self-Employed,82900.0,576.0
+C02614,44,Bengaluru,Salaried,46600.0,773.0
+C02615,25,Pune,Self-Employed,49400.0,733.0
+C02616,47,Mumbai,Gig Worker,23300.0,599.0
+C02617,59,Bengaluru,Salaried,,646.0
+C02618,23,Jaipur,Self-Employed,41500.0,688.0
+C02619,46,Mumbai,Salaried,57500.0,606.0
+C02620,57,Bengaluru,Self-Employed,51800.0,550.0
+C02621,54,LUCKNOW ,Salaried,50600.0,679.0
+C02622,36,Jaipur,Salaried,45700.0,730.0
+C02623,25,Jaipur,Gig Worker,66400.0,731.0
+C02624,57,Mumbai,Self-Employed,42600.0,751.0
+C02625,56,Lucknow,Salaried,24200.0,581.0
+C02626,43,Delhi,Gig Worker,60200.0,694.0
+C02627,59,Bengaluru,Salaried,32400.0,671.0
+C02628,21,Bengaluru,Salaried,25700.0,684.0
+C02629,45,Jaipur,Self-Employed,29400.0,675.0
+C02630,22,Lucknow,Salaried,53000.0,644.0
+C02631,57,Pune,Salaried,44600.0,479.0
+C02632,47,Bengaluru,Self-Employed,17900.0,771.0
+C02633,56,Mumbai,Salaried,39200.0,713.0
+C02634,42,Bengaluru,Salaried,78900.0,586.0
+C02635,24,Bengaluru,Salaried,38100.0,723.0
+C02636,22,Delhi,Self-Employed,43300.0,659.0
+C02637,34,Bengaluru,Salaried,74600.0,661.0
+C02638,49,Jaipur,Salaried,66700.0,636.0
+C02639,26,Pune,Self-Employed,73800.0,728.0
+C02640,54,Jaipur,Salaried,13400.0,634.0
+C02641,30,Mumbai,Salaried,101700.0,613.0
+C02642,40,Bengaluru,Self-Employed,62100.0,769.0
+C02643,28,Delhi,Self-Employed,141200.0,677.0
+C02644,39,MUMBAI ,Salaried,32800.0,680.0
+C02645,38,BENGALURU ,Self-Employed,21100.0,738.0
+C02646,21,Mumbai,Self-Employed,46800.0,643.0
+C02647,43,Delhi,Salaried,41200.0,657.0
+C02648,51,Pune,Self-Employed,62600.0,711.0
+C02649,57,Mumbai,Self-Employed,75600.0,582.0
+C02650,33,Mumbai,Self-Employed,44800.0,705.0
+C02651,55,Mumbai,Salaried,41800.0,637.0
+C02652,55,Bengaluru,Self-Employed,59000.0,750.0
+C02653,59,Mumbai,Gig Worker,41500.0,728.0
+C02654,35,Bengaluru,Salaried,40000.0,719.0
+C02655,54,Bengaluru,Self-Employed,74400.0,578.0
+C02656,43,DELHI ,Self-Employed,82200.0,683.0
+C02657,23,Lucknow,Self-Employed,75900.0,608.0
+C02658,31,Delhi,Gig Worker,,687.0
+C02659,47,Bengaluru,Salaried,17800.0,528.0
+C02660,27,Delhi,Salaried,43600.0,582.0
+C02661,37,Bengaluru,Salaried,33200.0,773.0
+C02662,51,Mumbai,Salaried,44000.0,716.0
+C02663,26,Jaipur,Salaried,34500.0,665.0
+C02664,40,Mumbai,Self-Employed,46200.0,626.0
+C02665,29,Bengaluru,Gig Worker,29200.0,614.0
+C02666,41,Mumbai,Salaried,26200.0,704.0
+C02667,30,Delhi,Self-Employed,80800.0,666.0
+C02668,58,Mumbai,Salaried,30100.0,798.0
+C02669,23,Bengaluru,Salaried,46600.0,677.0
+C02670,58,BENGALURU ,Salaried,71600.0,694.0
+C02671,51,Lucknow,Salaried,70400.0,593.0
+C02672,54,Pune,Salaried,66700.0,665.0
+C02673,54,Lucknow,Self-Employed,53400.0,702.0
+C02674,28,Mumbai,Self-Employed,64600.0,664.0
+C02675,57,Jaipur,Salaried,86500.0,656.0
+C02676,44,Bengaluru,Salaried,56500.0,713.0
+C02677,58,Bengaluru,Salaried,20400.0,796.0
+C02678,55,Lucknow,Gig Worker,36800.0,700.0
+C02679,43,Pune,Gig Worker,63800.0,770.0
+C02680,35,Lucknow,Salaried,35200.0,734.0
+C02681,25,Pune,Salaried,96700.0,766.0
+C02682,24,Delhi,Salaried,45300.0,647.0
+C02683,36,Pune,Self-Employed,48500.0,676.0
+C02684,52,Bengaluru,Salaried,77400.0,676.0
+C02685,40,Lucknow,Salaried,42900.0,728.0
+C02686,39,Jaipur,Salaried,50500.0,745.0
+C02687,30,DELHI ,Salaried,69900.0,699.0
+C02688,43,Delhi,Salaried,24000.0,751.0
+C02689,45,Delhi,Salaried,41000.0,651.0
+C02690,59,Bengaluru,Self-Employed,67700.0,752.0
+C02691,49,Delhi,Salaried,48000.0,761.0
+C02692,44,Pune,Salaried,90200.0,737.0
+C02693,56,BENGALURU ,Salaried,22900.0,699.0
+C02694,37,Jaipur,Salaried,21800.0,740.0
+C02695,57,Mumbai,Self-Employed,65900.0,627.0
+C02696,35,Bengaluru,Gig Worker,68800.0,704.0
+C02697,25,Delhi,Salaried,42700.0,711.0
+C02698,37,Jaipur,Gig Worker,55800.0,597.0
+C02699,26,Delhi,Self-Employed,65200.0,723.0
+C02700,25,Delhi,Self-Employed,32300.0,603.0
+C02701,55,Delhi,Salaried,33900.0,660.0
+C02702,51,Jaipur,Salaried,50800.0,693.0
+C02703,29,Delhi,Salaried,70000.0,639.0
+C02704,53,Bengaluru,Gig Worker,,696.0
+C02705,23,Pune,Self-Employed,42700.0,695.0
+C02706,32,Pune,Salaried,41800.0,633.0
+C02707,48,Delhi,Salaried,56300.0,730.0
+C02708,32,Delhi,Salaried,46400.0,637.0
+C02709,49,Bengaluru,Salaried,36500.0,850.0
+C02710,55,Delhi,Self-Employed,81800.0,682.0
+C02711,23,Pune,Salaried,36600.0,608.0
+C02712,21,Mumbai,Self-Employed,40900.0,621.0
+C02713,57,Bengaluru,Self-Employed,22800.0,770.0
+C02714,41,Delhi,Self-Employed,33800.0,661.0
+C02715,40,Bengaluru,Self-Employed,58800.0,595.0
+C02716,39,Delhi,Salaried,53900.0,750.0
+C02717,37,Pune,Self-Employed,61100.0,661.0
+C02718,47,Delhi,Self-Employed,59800.0,736.0
+C02719,43,Lucknow,Salaried,119300.0,755.0
+C02720,27,Pune,Salaried,33300.0,709.0
+C02721,45,Delhi,Salaried,22500.0,858.0
+C02722,47,Delhi,Salaried,29100.0,569.0
+C02723,25,Mumbai,Salaried,34000.0,633.0
+C02724,35,Delhi,Salaried,30100.0,672.0
+C02725,51,Delhi,Self-Employed,48600.0,848.0
+C02726,45,Jaipur,Salaried,81900.0,816.0
+C02727,26,Bengaluru,Salaried,93200.0,780.0
+C02728,22,Delhi,Salaried,58500.0,634.0
+C02729,43,Bengaluru,Salaried,122200.0,643.0
+C02730,39,Mumbai,Gig Worker,39700.0,632.0
+C02731,58,Lucknow,Salaried,22400.0,635.0
+C02732,41,Delhi,Salaried,74900.0,794.0
+C02733,57,Pune,Salaried,20400.0,673.0
+C02734,29,Pune,Salaried,33200.0,682.0
+C02735,38,Delhi,Self-Employed,58900.0,744.0
+C02736,26,Delhi,Self-Employed,44500.0,574.0
+C02737,43,MUMBAI ,Salaried,42800.0,694.0
+C02738,28,Jaipur,Self-Employed,27400.0,613.0
+C02739,40,Bengaluru,Salaried,46400.0,669.0
+C02740,34,Pune,Self-Employed,73300.0,649.0
+C02741,28,Jaipur,Salaried,47100.0,645.0
+C02742,24,Jaipur,Salaried,32100.0,706.0
+C02743,40,Bengaluru,Self-Employed,26600.0,705.0
+C02744,57,Bengaluru,Self-Employed,32400.0,675.0
+C02745,28,Pune,Salaried,55600.0,716.0
+C02746,36,Mumbai,Gig Worker,54400.0,629.0
+C02747,29,Jaipur,Gig Worker,32500.0,738.0
+C02748,52,Delhi,Salaried,17200.0,676.0
+C02749,37,Delhi,Self-Employed,,656.0
+C02750,59,Jaipur,Self-Employed,31100.0,634.0
+C02751,30,Mumbai,Salaried,63600.0,673.0
+C02752,24,Delhi,Salaried,33200.0,821.0
+C02753,43,DELHI ,Self-Employed,29900.0,686.0
+C02754,46,Bengaluru,Self-Employed,50000.0,610.0
+C02755,59,Jaipur,Salaried,134700.0,754.0
+C02756,54,Delhi,Salaried,65300.0,657.0
+C02757,55,Delhi,Salaried,49600.0,710.0
+C02758,45,Bengaluru,Gig Worker,54800.0,648.0
+C02759,35,Lucknow,Self-Employed,21200.0,780.0
+C02760,37,Mumbai,Salaried,28100.0,649.0
+C02761,26,Lucknow,Gig Worker,15100.0,788.0
+C02762,37,Jaipur,Self-Employed,101600.0,617.0
+C02763,35,Mumbai,Salaried,,669.0
+C02764,22,Jaipur,Salaried,55600.0,788.0
+C02765,28,Pune,Salaried,49600.0,702.0
+C02766,41,Bengaluru,Salaried,23200.0,849.0
+C02767,35,Mumbai,Salaried,42200.0,671.0
+C02768,59,Jaipur,Self-Employed,104500.0,708.0
+C02769,39,Jaipur,Gig Worker,49500.0,823.0
+C02770,58,Pune,Salaried,36200.0,584.0
+C02771,46,LUCKNOW ,Self-Employed,21100.0,575.0
+C02772,22,Bengaluru,Gig Worker,86800.0,634.0
+C02773,28,Jaipur,Salaried,45200.0,747.0
+C02774,48,Jaipur,Salaried,21200.0,577.0
+C02775,42,Delhi,Self-Employed,30800.0,732.0
+C02776,32,Delhi,Self-Employed,26200.0,727.0
+C02777,41,Mumbai,Salaried,43900.0,831.0
+C02778,56,Jaipur,Self-Employed,51200.0,763.0
+C02779,36,Mumbai,Self-Employed,37200.0,715.0
+C02780,22,Pune,Self-Employed,66100.0,785.0
+C02781,33,DELHI ,Self-Employed,48300.0,728.0
+C02782,57,Mumbai,Salaried,75200.0,658.0
+C02783,50,Bengaluru,Salaried,39700.0,610.0
+C02784,53,Delhi,Salaried,183600.0,650.0
+C02785,56,Lucknow,Gig Worker,36200.0,687.0
+C02786,25,Delhi,Gig Worker,31100.0,702.0
+C02787,32,Lucknow,Self-Employed,29400.0,541.0
+C02788,23,Delhi,Salaried,42400.0,675.0
+C02789,21,Lucknow,Salaried,21500.0,692.0
+C02790,53,Bengaluru,Salaried,53200.0,728.0
+C02791,57,DELHI ,Salaried,19800.0,804.0
+C02792,27,Delhi,Salaried,50100.0,703.0
+C02793,49,Delhi,Self-Employed,25400.0,626.0
+C02794,41,Bengaluru,Salaried,39300.0,563.0
+C02795,23,Jaipur,Self-Employed,61200.0,738.0
+C02796,56,Mumbai,Gig Worker,131500.0,629.0
+C02797,54,Bengaluru,Self-Employed,28700.0,751.0
+C02798,43,Bengaluru,Salaried,43600.0,788.0
+C02799,48,Bengaluru,Gig Worker,33700.0,582.0
+C02800,36,Pune,Self-Employed,31500.0,729.0
+C02801,51,Bengaluru,Salaried,33800.0,780.0
+C02802,38,Pune,Self-Employed,67600.0,761.0
+C02803,59,Lucknow,Gig Worker,37400.0,543.0
+C02804,23,Mumbai,Salaried,128300.0,630.0
+C02805,27,Delhi,Salaried,56200.0,600.0
+C02806,58,Delhi,Salaried,29600.0,727.0
+C02807,32,Bengaluru,Salaried,39500.0,719.0
+C02808,33,Mumbai,Self-Employed,32500.0,501.0
+C02809,51,Lucknow,Salaried,66800.0,669.0
+C02810,28,Bengaluru,Salaried,22300.0,746.0
+C02811,41,Bengaluru,Salaried,25500.0,700.0
+C02812,32,Jaipur,Salaried,35700.0,700.0
+C02813,28,Mumbai,Salaried,63400.0,664.0
+C02814,58,Jaipur,Self-Employed,81200.0,616.0
+C02815,28,Delhi,Salaried,86800.0,689.0
+C02816,24,Bengaluru,Salaried,59200.0,694.0
+C02817,47,Lucknow,Self-Employed,44900.0,733.0
+C02818,54,Jaipur,Gig Worker,66700.0,739.0
+C02819,25,Jaipur,Salaried,27900.0,696.0
+C02820,48,Mumbai,Salaried,20300.0,767.0
+C02821,42,Jaipur,Salaried,56800.0,664.0
+C02822,53,Bengaluru,Salaried,29700.0,589.0
+C02823,25,Bengaluru,Salaried,45300.0,723.0
+C02824,59,DELHI ,Gig Worker,49200.0,699.0
+C02825,45,Delhi,Self-Employed,52100.0,725.0
+C02826,53,Bengaluru,Salaried,71100.0,601.0
+C02827,35,Delhi,Gig Worker,,815.0
+C02828,57,Pune,Salaried,50900.0,740.0
+C02829,45,Jaipur,Salaried,38200.0,670.0
+C02830,25,Lucknow,Salaried,48900.0,625.0
+C02831,56,Delhi,Salaried,35700.0,765.0
+C02832,52,Lucknow,Gig Worker,42700.0,613.0
+C02833,32,Delhi,Salaried,,848.0
+C02834,42,Bengaluru,Self-Employed,50600.0,647.0
+C02835,36,Jaipur,Salaried,57100.0,810.0
+C02836,42,Delhi,Gig Worker,33900.0,677.0
+C02837,58,Delhi,Self-Employed,,801.0
+C02838,56,Delhi,Salaried,65700.0,639.0
+C02839,29,Bengaluru,Salaried,65900.0,691.0
+C02840,58,Jaipur,Gig Worker,51400.0,746.0
+C02841,38,Delhi,Salaried,74300.0,736.0
+C02842,48,DELHI ,Salaried,82600.0,767.0
+C02843,50,Bengaluru,Gig Worker,53000.0,656.0
+C02844,39,MUMBAI ,Salaried,44300.0,696.0
+C02845,38,Pune,Salaried,69700.0,777.0
+C02846,38,Lucknow,Salaried,31000.0,641.0
+C02847,54,Pune,Salaried,33800.0,730.0
+C02848,36,Jaipur,Salaried,45500.0,675.0
+C02849,31,Bengaluru,Salaried,21300.0,704.0
+C02850,35,Jaipur,Salaried,67700.0,696.0
+C02851,28,Delhi,Salaried,30200.0,635.0
+C02852,36,Delhi,Salaried,37700.0,672.0
+C02853,25,PUNE ,Gig Worker,42400.0,700.0
+C02854,24,Delhi,Salaried,,683.0
+C02855,49,Lucknow,Salaried,39900.0,800.0
+C02856,24,Pune,Salaried,45200.0,761.0
+C02857,43,Lucknow,Self-Employed,45400.0,710.0
+C02858,51,Mumbai,Salaried,38100.0,637.0
+C02859,49,Bengaluru,Salaried,32900.0,632.0
+C02860,38,Pune,Self-Employed,,828.0
+C02861,28,Mumbai,Salaried,18100.0,619.0
+C02862,57,Bengaluru,Self-Employed,42500.0,698.0
+C02863,53,Pune,Gig Worker,37800.0,715.0
+C02864,44,Lucknow,Self-Employed,56300.0,668.0
+C02865,24,Pune,Salaried,24200.0,620.0
+C02866,22,Delhi,Salaried,37200.0,635.0
+C02867,33,Bengaluru,Salaried,44500.0,652.0
+C02868,27,Bengaluru,Self-Employed,75500.0,640.0
+C02869,54,Delhi,Gig Worker,54100.0,783.0
+C02870,29,Mumbai,Gig Worker,27400.0,689.0
+C02871,32,Mumbai,Salaried,37400.0,653.0
+C02872,59,Delhi,Self-Employed,69500.0,697.0
+C02873,52,Bengaluru,Salaried,27200.0,737.0
+C02874,29,Delhi,Self-Employed,45000.0,666.0
+C02875,35,BENGALURU ,Salaried,46400.0,753.0
+C02876,41,Delhi,Salaried,39200.0,601.0
+C02877,46,Pune,Salaried,156900.0,772.0
+C02878,57,Delhi,Gig Worker,38700.0,689.0
+C02879,54,Lucknow,Salaried,57100.0,687.0
+C02880,59,Delhi,Salaried,33000.0,641.0
+C02881,22,Bengaluru,Salaried,59100.0,604.0
+C02882,30,Mumbai,Salaried,69000.0,573.0
+C02883,42,Mumbai,Gig Worker,35800.0,637.0
+C02884,22,Bengaluru,Salaried,45500.0,731.0
+C02885,34,Jaipur,Salaried,31200.0,623.0
+C02886,26,Lucknow,Self-Employed,,582.0
+C02887,57,Mumbai,Salaried,74400.0,626.0
+C02888,23,Delhi,Salaried,36300.0,663.0
+C02889,26,Pune,Salaried,,666.0
+C02890,28,Bengaluru,Salaried,103200.0,681.0
+C02891,26,DELHI ,Salaried,32500.0,762.0
+C02892,43,Pune,Salaried,41700.0,777.0
+C02893,35,Bengaluru,Salaried,97600.0,830.0
+C02894,56,Pune,Self-Employed,43700.0,576.0
+C02895,31,Mumbai,Self-Employed,43300.0,630.0
+C02896,41,Mumbai,Gig Worker,26800.0,739.0
+C02897,46,Delhi,Salaried,22300.0,658.0
+C02898,45,Pune,Salaried,43300.0,750.0
+C02899,52,Delhi,Gig Worker,54900.0,704.0
+C02900,28,Pune,Self-Employed,53500.0,801.0
+C02901,40,Jaipur,Salaried,37600.0,763.0
+C02902,52,Pune,Salaried,47100.0,764.0
+C02903,54,Delhi,Salaried,20400.0,661.0
+C02904,45,Mumbai,Salaried,57400.0,683.0
+C02905,46,Bengaluru,Salaried,50100.0,669.0
+C02906,54,Bengaluru,Salaried,113300.0,585.0
+C02907,45,LUCKNOW ,Gig Worker,46800.0,793.0
+C02908,58,Mumbai,Salaried,30500.0,742.0
+C02909,25,Jaipur,Salaried,45600.0,666.0
+C02910,34,Delhi,Salaried,40200.0,781.0
+C02911,25,Mumbai,Self-Employed,,646.0
+C02912,24,Delhi,Self-Employed,47200.0,561.0
+C02913,39,Pune,Salaried,26500.0,761.0
+C02914,29,Delhi,Salaried,22300.0,601.0
+C02915,36,Mumbai,Self-Employed,52500.0,676.0
+C02916,38,PUNE ,Self-Employed,86900.0,704.0
+C02917,45,Bengaluru,Salaried,48300.0,717.0
+C02918,57,Delhi,Gig Worker,,749.0
+C02919,54,Delhi,Salaried,73600.0,731.0
+C02920,35,Bengaluru,Salaried,52600.0,728.0
+C02921,33,Mumbai,Salaried,32300.0,635.0
+C02922,51,Delhi,Salaried,50900.0,711.0
+C02923,25,Bengaluru,Salaried,80300.0,585.0
+C02924,42,Mumbai,Salaried,59200.0,799.0
+C02925,37,Bengaluru,Self-Employed,65300.0,592.0
+C02926,28,Mumbai,Salaried,37900.0,666.0
+C02927,45,DELHI ,Gig Worker,42600.0,598.0
+C02928,33,Delhi,Salaried,44200.0,639.0
+C02929,28,Mumbai,Salaried,45600.0,691.0
+C02930,46,Delhi,Gig Worker,78900.0,653.0
+C02931,27,Mumbai,Self-Employed,16200.0,770.0
+C02932,47,Lucknow,Self-Employed,47300.0,706.0
+C02933,27,JAIPUR ,Self-Employed,45000.0,658.0
+C02934,37,Mumbai,Salaried,25200.0,681.0
+C02935,52,Bengaluru,Salaried,63100.0,775.0
+C02936,29,Bengaluru,Salaried,33700.0,754.0
+C02937,50,Jaipur,Salaried,39700.0,610.0
+C02938,49,Mumbai,Salaried,107100.0,642.0
+C02939,56,Mumbai,Salaried,73500.0,723.0
+C02940,27,Mumbai,Gig Worker,60400.0,715.0
+C02941,48,Delhi,Gig Worker,55300.0,616.0
+C02942,57,Mumbai,Self-Employed,43300.0,742.0
+C02943,50,Jaipur,Self-Employed,114700.0,628.0
+C02944,28,Lucknow,Salaried,66900.0,781.0
+C02945,53,Delhi,Salaried,33300.0,727.0
+C02946,25,Bengaluru,Self-Employed,24800.0,611.0
+C02947,43,Mumbai,Self-Employed,60200.0,653.0
+C02948,40,Bengaluru,Salaried,45500.0,652.0
+C02949,41,Bengaluru,Salaried,24500.0,701.0
+C02950,41,Delhi,Salaried,56500.0,676.0
+C02951,22,Jaipur,Salaried,41300.0,610.0
+C02952,40,LUCKNOW ,Salaried,59200.0,592.0
+C02953,57,Pune,Salaried,56900.0,728.0
+C02954,38,Pune,Self-Employed,35500.0,710.0
+C02955,31,Bengaluru,Gig Worker,62000.0,697.0
+C02956,59,Mumbai,Salaried,37300.0,709.0
+C02957,24,Delhi,Self-Employed,38400.0,647.0
+C02958,39,Bengaluru,Self-Employed,36700.0,703.0
+C02959,40,Delhi,Salaried,77600.0,868.0
+C02960,39,Jaipur,Self-Employed,41100.0,772.0
+C02961,56,Mumbai,Salaried,86500.0,670.0
+C02962,37,Mumbai,Salaried,104000.0,653.0
+C02963,58,MUMBAI ,Salaried,,490.0
+C02964,23,Lucknow,Gig Worker,12500.0,765.0
+C02965,49,DELHI ,Gig Worker,74600.0,745.0
+C02966,44,Delhi,Salaried,40000.0,652.0
+C02967,30,Delhi,Salaried,31600.0,590.0
+C02968,29,Pune,Salaried,35800.0,609.0
+C02969,49,Lucknow,Self-Employed,38700.0,721.0
+C02970,45,MUMBAI ,Salaried,83600.0,684.0
+C02971,44,Lucknow,Salaried,50100.0,738.0
+C02972,22,Mumbai,Self-Employed,83100.0,696.0
+C02973,44,Pune,Salaried,58200.0,758.0
+C02974,59,Delhi,Salaried,40600.0,716.0
+C02975,21,Bengaluru,Salaried,39100.0,748.0
+C02976,39,Pune,Salaried,60000.0,544.0
+C02977,40,Bengaluru,Salaried,67500.0,604.0
+C02978,55,Mumbai,Salaried,73000.0,664.0
+C02979,32,Jaipur,Salaried,41500.0,766.0
+C02980,39,Lucknow,Gig Worker,50500.0,822.0
+C02981,48,Bengaluru,Salaried,60600.0,679.0
+C02982,23,Bengaluru,Gig Worker,39200.0,647.0
+C02983,52,Jaipur,Salaried,28000.0,553.0
+C02984,53,Mumbai,Self-Employed,32400.0,750.0
+C02985,49,Jaipur,Salaried,41800.0,651.0
+C02986,46,Mumbai,Self-Employed,62800.0,880.0
+C02987,50,Pune,Salaried,82200.0,638.0
+C02988,51,Delhi,Salaried,25300.0,837.0
+C02989,56,Mumbai,Salaried,35600.0,742.0
+C02990,37,BENGALURU ,Salaried,39700.0,618.0
+C02991,38,Bengaluru,Gig Worker,66700.0,706.0
+C02992,45,Jaipur,Gig Worker,36800.0,744.0
+C02993,28,Lucknow,Self-Employed,38400.0,674.0
+C02994,54,DELHI ,Salaried,24700.0,749.0
+C02995,51,Mumbai,Gig Worker,58000.0,747.0
+C02996,45,Mumbai,Self-Employed,43400.0,732.0
+C02997,32,Bengaluru,Salaried,34700.0,689.0
+C02998,34,Bengaluru,Salaried,41500.0,608.0
+C02999,37,Jaipur,Self-Employed,77400.0,685.0
+C03000,46,Pune,Salaried,29700.0,702.0

@@ -1,0 +1,16 @@
+employment_type,score_band,loans,default_rate_pct,net_profit_lakh
+Gig Worker,1. Below 600,44,61.36,-21.1
+Self-Employed,1. Below 600,144,60.42,-59.7
+Salaried,1. Below 600,260,48.46,-84.8
+Gig Worker,2. 600-649,114,42.98,-43.9
+Salaried,2. 600-649,586,26.79,-85.7
+Self-Employed,2. 600-649,264,26.52,-29.0
+Gig Worker,3. 650-699,163,23.31,-23.9
+Self-Employed,3. 650-699,389,13.11,-7.8
+Gig Worker,4. 700-749,156,10.9,-1.7
+Salaried,3. 650-699,876,8.9,9.2
+Self-Employed,4. 700-749,337,6.82,7.1
+Salaried,4. 700-749,723,4.01,40.6
+Gig Worker,5. 750+,102,0.98,6.4
+Salaried,5. 750+,611,0.98,33.3
+Self-Employed,5. 750+,231,0.43,14.4

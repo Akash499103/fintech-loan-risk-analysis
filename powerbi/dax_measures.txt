@@ -1,0 +1,13 @@
+Total Loans = COUNTROWS(loan_master)
+
+Disbursed = SUM(loan_master[loan_amount])
+
+Default Rate = AVERAGE(loan_master[defaulted])
+
+Net Profit = SUM(loan_master[net_profit])
+
+Profit Margin = DIVIDE([Net Profit], [Disbursed])
+
+Profit at 675 Cutoff = CALCULATE([Net Profit], loan_master[credit_score] >= 675)
+
+Profit Uplift = [Profit at 675 Cutoff] - [Net Profit]
